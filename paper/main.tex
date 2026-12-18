@@ -21,15 +21,14 @@
 
 \author{Samuel Oyeneye \\
   African Institute for Mathematical Sciences (AIMS), South Africa \\
-  \texttt{soyeneye@aims.ac.za}}
+  \texttt{soyeneye@aims.ac.za} \\
+  \faGithub\ \href{https://github.com/neyedhayo/krigy_artemotion28}{\texttt{github.com/neyedhayo/krigy\_artemotion28}}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
 Do people who speak different languages feel the same way about a painting? ArtEmotion-28 asks systems to predict their emotional responses, and its official baseline shows that adding the painting to a caption can make predictions worse. This paper presents a system for all three subtasks built around one image model: a linear classifier on frozen vision features whose weights vary by language. Its output is added to three text classifiers for emotion prediction (ST1), corrected with other languages' responses for sentiment divergence (ST2), and used alone for image-only prediction (ST3). On the development set the system beats the official baseline in every subtask: 0.599 against 0.535 macro-F1 in ST1, 0.693 against 0.795 bits of log loss in ST2, and 0.478 against 0.449 cultural contrast in ST3, where the difference is not significant. In ST1 the painting helps all four text ensembles tested, significantly so for three. For the strongest, the gain is only 0.006 and half of it comes from a single caption, a warning against over-reading small multimodal gains.
-
-\smallskip\noindent\faGithub\ \href{https://github.com/neyedhayo/krigy_artemotion28}{\texttt{neyedhayo/krigy\_artemotion28}}
 \end{abstract}
 
 \section{Introduction}
@@ -40,7 +39,7 @@ The organisers pose an open challenge: \emph{make the image help}. Their fine-tu
 
 The strategy here is to keep the modalities apart. A single image model learns how annotators of each language responded to the training paintings, and its evidence is added only at prediction time. The same model is the whole ST3 system and the starting point for ST2, where it is corrected with the revealed responses of other languages by \emph{kriging}, a standard way to predict a value from correlated ones \citep{cressie-1990-kriging}. Apart from fine-tuning two text encoders, everything is a linear or closed-form model on frozen features.
 
-The main findings on the development set are:
+My main findings on the development set are:
 \begin{itemize}
 \setlength{\itemsep}{0pt}
 \item The system beats the official baselines in all three subtasks, significantly so in ST1 and ST2.
@@ -48,7 +47,7 @@ The main findings on the development set are:
 \item In ST2 the painting and the other languages carry complementary information: removing either is significantly worse.
 \end{itemize}
 
-The official evaluation phase takes place in January 2027, so all results here are on the development set.
+All models were trained on the training split and evaluated on the development set with the official scorers.
 
 \input{pipeline}
 
@@ -62,7 +61,7 @@ The official evaluation phase takes place in January 2027, so all results here a
 
 \section{System Overview}
 
-Figure~\ref{fig:pipeline} shows the whole system.
+Figure~\ref{fig:pipeline} shows the whole system, which has three stages. First, frozen vision encoders turn the painting into features, and the image model turns these into a prediction for each language (Section~\ref{sec:image}). Second, each subtask adds the other evidence it is given. In ST1, text classifiers read the caption and late fusion adds the image evidence to their scores (Section~\ref{sec:st1}). In ST2, kriging corrects the image prediction with the responses of other languages (Section~\ref{sec:st2}). ST3 gives nothing beyond the painting, so the image prediction is the answer (Section~\ref{sec:st3}). Third, the system outputs one emotion in ST1 and a positive share in ST2 and ST3. Since the image model is trained separately from the text classifiers, its contribution can be switched off and measured.
 
 \subsection{A shared image model}
 \label{sec:image}
@@ -74,6 +73,7 @@ p(y \mid v, l) \propto \exp\big( (w_y + u_{l,y})^\top x_v + b_{l,y} \big),
 where $w$ is shared by all languages and $u_l$ lets the same visual feature push languages in different directions. The weights are fitted to annotator counts by maximum likelihood with separate L2 penalties on $w$ and $u$. One model is trained per encoder, and their probabilities are averaged over CLIP ViT-B/32 and ViT-L/14 \citep{radford-etal-2021-clip} and SigLIP~2 Base \citep{tschannen-etal-2025-siglip2}. ST1 uses the eight emotions as classes; ST2 and ST3 use positive against negative.
 
 \subsection{ST1: text ensemble plus image evidence}
+\label{sec:st1}
 
 Three text classifiers with complementary strengths are combined:
 \begin{itemize}
@@ -96,6 +96,7 @@ s_{\text{mm}}(y) = s_{\text{text}}(y) + \alpha \log \frac{p(y \mid v, l)}{\pi_l(
 Both runs share every text parameter, so their difference is due to the image term alone. The text-only run never sees the painting and is therefore identical on a caption and its decoy.
 
 \subsection{ST2: kriging over languages}
+\label{sec:st2}
 
 Kriging comes from geostatistics, where the value at an unmeasured place is estimated from measurements at other places, giving more weight to places that usually vary together with it \citep{cressie-1990-kriging}. Here, languages take the role of places and the image model supplies the starting estimate.
 
@@ -108,6 +109,7 @@ where $D$ is diagonal with the sampling variance $m_l(1-m_l)/5$ of five annotato
 In Figure~\ref{fig:pipeline}, Tagalog and Vietnamese annotators were less positive (0.2 and 0.4) than the image model expected (0.50 and 0.60). Taking all five revealed languages together, kriging lowers the estimate for Korean from 0.26 to 0.22, closer to the observed 0.00.
 
 \subsection{ST3: the image model alone}
+\label{sec:st3}
 
 ST3 uses the binary image model of Section~\ref{sec:image} directly. The official baseline is the same kind of model with CLIP ViT-B/32 and only (painting, language) pairs with five or more annotators. This system instead trains on all annotations and averages three encoders.
 
@@ -254,10 +256,10 @@ In pilot runs I also tied the weights of similar languages through a multi-task 
 
 One language-aware image model, reused in three ways, beats the official baselines on all three ArtEmotion-28 subtasks. Keeping image and text separate until the end lets the painting help where joint fine-tuning did not, and makes it possible to measure by how much. The measured gain is significant for most of the ensembles but small, and for the best one it is within noise. The clearest result is in ST2: what a culture feels about a painting is predicted best by combining the painting with how other cultures responded.
 
-There are three limitations. All results are on 86 development paintings. The positive/negative split hides differences such as awe against amusement. Finally, a language is not a culture: the estimates here describe the annotators of this dataset and should not be used to make claims about groups of people or to profile individuals. Future work could fit the fusion weights on out-of-fold training predictions instead of the small development set.
+There are three limitations. All results are on 86 development paintings. The positive/negative split hides differences such as awe and amusement. Finally, a language is not a culture: the estimates here describe the annotators of this dataset and should not be used to make claims about groups of people or to profile individuals. Future work could fit the fusion weights on out-of-fold training predictions instead of the small development set.
 
 \section*{Acknowledgments}
-I thank the teaching assistants for their guidance. This work was done for the course \emph{Advanced Language and Multimodal Models} at AIMS South Africa, taught by Shamsuddeen Hassan Muhammad and Idris Abdulmumin, whose teaching has had a lasting impact on my learning.
+I thank Shamsuddeen Hassan Muhammad and Idris Abdulmumin, who taught the course \emph{Advanced Language and Multimodal Models} at AIMS South Africa, for which this work was done. Their teaching has had a lasting impact on my learning. I also thank the course tutors, Rado and Abdelkhalig, for their guidance.
 
 \bibliography{references}
 \bibliographystyle{acl_natbib}
