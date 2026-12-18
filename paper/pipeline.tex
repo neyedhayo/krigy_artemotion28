@@ -1,0 +1,42 @@
+% Pipeline figure. To remove it, delete the line \input{pipeline} in main.tex.
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=2mm]},
+  box/.style={draw=#1!75!black, fill=#1!9, rounded corners=2.5pt, line width=.6pt, align=center, inner sep=4pt},
+  data/.style={draw=black!35, fill=white, rounded corners=2.5pt, line width=.5pt, align=center, inner sep=4pt},
+  result/.style={align=left, anchor=west, inner sep=2pt},
+  flow/.style={->, line width=.7pt, draw=black!60},
+  img/.style={->, line width=1.1pt, draw=pblue},
+  note/.style={font=\scriptsize, text=black!65, align=center}]
+\definecolor{pblue}{HTML}{257DE0}
+\definecolor{pgray}{HTML}{8A8A8A}
+% inputs
+\node[data, text width=2.75cm] (cap) at (0,2.05) {\textbf{Caption} (English)\\[1pt]\scriptsize ``A samurai dressed in his regalia, contemplates\ldots''};
+\node[inner sep=0pt, draw=black!35, line width=.5pt] (pic) at (0,0) {\includegraphics[height=1.75cm]{figures/kuniyoshi.jpg}};
+\node[data, text width=2.75cm] (rev) at (0,-2.05) {\textbf{Revealed responses}\\[1pt]\scriptsize Tagalog 0.2, Hausa 0.8,\\ Vietnamese 0.4, \ldots};
+% models
+\node[box=pgray, text width=3.3cm] (text) at (4.55,2.05) {\textbf{Three text classifiers}\\[1pt]\scriptsize XLM-R, AfroXLMR, TF-IDF};
+\node[box=pgray, text width=2.35cm] (enc) at (3.2,0) {\textbf{Frozen encoders}\\[1pt]\scriptsize CLIP-B/32, SigLIP 2,\\ CLIP-L/14};
+\node[box=pblue, text width=2.35cm, line width=1.1pt] (im) at (6.45,0) {\textbf{Image model}\\[1pt]\scriptsize linear, weights differ by language};
+\node[box=pgray, text width=2.35cm] (fus) at (9.75,2.05) {\textbf{Late fusion}\\[1pt]\scriptsize add image evidence};
+\node[box=pgray, text width=2.35cm] (kri) at (9.75,-2.05) {\textbf{Kriging}\\[1pt]\scriptsize correct with other languages};
+% outputs
+\node[result] (o1) at (12.1,2.05) {\textbf{ST1} emotion\\[1pt]\scriptsize text-only: contentment\\[-1pt]\scriptsize multimodal: \textcolor{pblue}{\textbf{awe}}};
+\node[result] (o3) at (12.1,0) {\textbf{ST3} positive share\\[1pt]\scriptsize Korean: \textcolor{pblue}{\textbf{0.26}}};
+\node[result] (o2) at (12.1,-2.05) {\textbf{ST2} positive share\\[1pt]\scriptsize Korean: \textcolor{pblue}{\textbf{0.22}}\\[-1pt]\scriptsize (observed: 0.00)};
+% flows
+\draw[flow] (cap) -- (text);
+\draw[flow] (text) -- (fus);
+\draw[flow] (fus) -- (o1);
+\draw[flow] (pic) -- (enc);
+\draw[flow] (enc) -- (im);
+\draw[img] (im) -- (o3);
+\draw[img, rounded corners=3pt] (im.north) |- ([yshift=-3mm]fus.west);
+\draw[img, rounded corners=3pt] (im.south) |- ([yshift=3mm]kri.west);
+\draw[flow] ([yshift=-2mm]rev.east) -- ([yshift=-2mm]kri.west);
+\draw[flow] (kri) -- (o2);
+\end{tikzpicture}
+\caption{System overview with a real development example. One image model (blue) serves all three subtasks, trained on eight emotions for ST1 and on positive against negative for ST2 and ST3: its evidence is added to the text classifiers in ST1, it is corrected by the revealed responses of other languages in ST2, and it is the whole system in ST3. Painting: Kuniyoshi, \emph{Uesugi Kenshin} (1844).}
+\label{fig:pipeline}
+\end{figure*}

@@ -1,0 +1,353 @@
+id,language,image,caption,gold,text,multimodal,kind
+st1_000108,Arabic,Impressionism/egon-schiele_melon-1905.jpg,فاكهه كبيره وانا ادور موضوع على الطاوله بجانبها فاكهه اصغر منها من نفس النوع ولكنها فاسده,contentment,awe,contentment,fixed by image
+st1_000121,Indonesian,Naive_Art_Primitivism/david-burliuk_a-girl-watering-horse.jpg,Wanita di dalam gambar tampak senang saat akan memberi makan kuda peliharaannya.,excitement,amusement,excitement,fixed by image
+st1_000160,Tamil,High_Renaissance/pietro-perugino_trinity-and-six-saints.jpg,மாத கையில் குழந்தையை வைத்திருக்கிறார் அவருக்கு அருகில் வலது மற்றும் இடது பக்கம் சேர்த்து ஆறு பேர் நிற்கின்றனர்,contentment,amusement,contentment,fixed by image
+st1_000184,English,Impressionism/alfred-sisley_path-near-sevres-1879.jpg,The park is uncrowded and there is lots of vibrant greens.,contentment,amusement,contentment,fixed by image
+st1_000400,English,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,The town looks like it is a major contributor to air and water pollution.,sadness,disgust,sadness,fixed by image
+st1_000434,Kazakh,Northern_Renaissance/albrecht-durer_the-sudarium-of-st-veronica-1510.jpg,Үш сақалды ер кісі жалғыз бір адамды қателігі үшін жазалап жатқанын көре аламыз.,fear,sadness,fear,fixed by image
+st1_000600,English,Romanticism/paul-cezanne_rock-in-the-forest-of-fontainbleau-1868.jpg,The bright orange leaves show me that Nature has its own color palette,awe,excitement,awe,fixed by image
+st1_000669,Igbo,Impressionism/john-singer-sargent_charles-deering-1917.jpg,"Agadi nwoke a yi uwe na akpụụkwụ mara mma nke na-egosi na ọ bụ ọgaranya, etu o si nọrọ ala na ndo ma tukọọ ụkwụ ya na-egosi onye ihe zuuru oke.",contentment,awe,contentment,fixed by image
+st1_000748,Indonesian,Early_Renaissance/benozzo-gozzoli_the-dance-of-salome-detail-1462-1.jpg,Seorang raja tampak mengadakan jamuan mewah. Semua tamu tampak mengenakan pakaian rapi.,excitement,contentment,excitement,fixed by image
+st1_001020,Igbo,Post_Impressionism/istvan-ilosvai-varga_pumping-the-well-1957.jpg,Ọnọdụ ụlọ ndị a niile adịchaghị mma n'anya,disgust,sadness,disgust,fixed by image
+st1_001098,Arabic,Naive_Art_Primitivism/martiros-saryan_illustration-to-armenian-folk-tales-1937-12.jpg,عصفور يبدو انه يتناول الطعام من خلفه طائر جارح يبدو انه سيلتهمه,awe,amusement,awe,fixed by image
+st1_001187,Swahili,Realism/edouard-manet_the-head-of-christ.jpg,"Mwamume amedungwa na miiba iliyo kichwani, anatokwa na damu, nguvu zake zinafifia",sadness,fear,sadness,fixed by image
+st1_001287,Hindi,Abstract_Expressionism/richard-diebenkorn_sausalito-1.jpg,"""एक अजीब सी पेंटिंग जिसके बीच में एक बड़ी मधुमक्खी के जैसी आकृति बनी हुई है।"" 165",disgust,awe,disgust,fixed by image
+st1_001328,Swahili,Romanticism/thomas-cole_sunny-morning-on-the-hudson-river-1827.jpg,Mawingu mepesi meupe yanaonekana kama na moshi unaotoka milimani,awe,fear,awe,fixed by image
+st1_001373,Setswana,Abstract_Expressionism/paul-reed_16j-1963.jpg,"Mebala e mehibidu mo dibopegeong tseno ga e tshwane, o mongwe bohibidu bo tseneletse thata fa o mongwe bo sa tsenelela.",awe,contentment,awe,fixed by image
+st1_001716,Chinese,Naive_Art_Primitivism/david-burliuk_a-girl-watering-horse.jpg,画面中少女和小马在看玻璃罐子，让人觉得十分温馨有趣。,contentment,amusement,contentment,fixed by image
+st1_001815,Setswana,Realism/edouard-manet_the-head-of-christ.jpg,Monna o rwele tuku  e bile ga apara sekipa,awe,contentment,awe,fixed by image
+st1_001831,Hausa,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,"Abun bayi kyau ba, yayi baƙi ga kuma launin ja da kore, ya samin kuncin dana ke kallon sa",disgust,amusement,disgust,fixed by image
+st1_001859,English,Impressionism/john-singer-sargent_a-gust-of-wind.jpg,The girl is hold her hat on due to the wind during a walk under  a blue sky with pure white clouds,awe,contentment,awe,fixed by image
+st1_001873,Korean,Realism/ivan-shishkin_gathering-storm-1884.jpg,어두운 하늘이 곧 비가 내릴 거 같은 날씨를 보여줘요.,fear,disgust,fear,fixed by image
+st1_002065,Yoruba,Romanticism/dante-gabriel-rossetti_the-sermon-on-the-mount-1862.jpg,Kò lè ṣí rúdurùdu bí àwon àtẹ̀lé bá fi ara balẹ̀ gbọ́ ohun tí asíwájú wọn ńsọ,contentment,fear,contentment,fixed by image
+st1_002180,English,High_Renaissance/pietro-perugino_trinity-and-six-saints.jpg,It looks old and I like history behind art.,awe,contentment,awe,fixed by image
+st1_002194,Setswana,Impressionism/antoine-blanchard_eglise-de-saint-germain-des-pres.jpg,batho ba tsamaya tsamaya mo teropong ba lebega ba itumetse le pula e fetsa go na.,excitement,contentment,excitement,fixed by image
+st1_002216,Hausa,Impressionism/egon-schiele_melon-1905.jpg,"Wajan da aka ajjiye kabewa ba shi da datti, amma kamar kabewar ɗayar ta fara lalace wa",contentment,awe,contentment,fixed by image
+st1_002221,Yoruba,Realism/aleksey-savrasov_steppe-day-1852.jpg,Àwòrán yí fi ẹranko tí wọn wà agbegbe ati ibùgbé tio tẹ won lọrùn ti osi pese omi fún won,contentment,fear,contentment,fixed by image
+st1_002238,Igbo,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,Ọnọdụ ihe ndị a na gburugburu ya ha adịghị mma n'anya,fear,sadness,fear,fixed by image
+st1_002316,Swahili,Art_Nouveau_Modern/andrei-ryabushkin_illustration-for-the-coronation-album.jpg,"Watu wamesisumuka kufika kwenye nyumba ya ibada, huenda wamesafiri kwa muda mrefu na wengine hawajawahi kuona majengo hayo na wanashangaa sana na kushukuru.",excitement,contentment,excitement,fixed by image
+st1_002436,Korean,Impressionism/pierre-auguste-renoir_woman-s-head-5.jpg,단정한 사람처럼 보이지만 까맣고 깊은 눈이 너무 무서워 보여요.,disgust,fear,disgust,fixed by image
+st1_002464,Arabic,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,تنظر السيده ذو الشعر الابيض والرداء الاحمر في ابتسامه خفيفه رائعه,contentment,awe,contentment,fixed by image
+st1_002506,Igbo,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,Ihe eriri eriri ndị a yiri okpo na-ebi mmadụ n'ịme afọ,disgust,amusement,disgust,fixed by image
+st1_002724,IsiZulu,Romanticism/thomas-cole_sunny-morning-on-the-hudson-river-1827.jpg,lesi sithombe sezwe elinezintaba kanye nomfula ngemuva kwezintaba isimo sezulu esihle konke lokhu kuyangijabulisa ekujuleni kwenhliziyo,excitement,amusement,excitement,fixed by image
+st1_002743,IsiNdebele,Impressionism/john-henry-twachtman_back-of-coney-island.jpg,"Umbala omhlophe ngathi lirhwaba lilele emgwengweni, ngathi ungakuphathisa umgomani welothe.",fear,contentment,fear,fixed by image
+st1_002847,Hindi,Baroque/peter-paul-rubens_hagar-in-the-desert.jpg,ऐसा लगता है जैसे यह लड़की रास्ता भटक गई है और जंगल में आ गई है,sadness,awe,sadness,fixed by image
+st1_002885,Hausa,Early_Renaissance/benozzo-gozzoli_the-dance-of-salome-detail-1462-1.jpg,Yanayin mutanen da shigarsu yayi min kyau sannan Kuma kayan dake gaban taburin su ya bana Sha'awa Sosai,amusement,contentment,amusement,fixed by image
+st1_002934,IsiZulu,Art_Nouveau_Modern/andrei-ryabushkin_illustration-for-the-coronation-album.jpg,"Indlu yokukhonzela inkulu ngendlela eyisimanga, ibukeka ifana neyamaSulumane.",awe,fear,awe,fixed by image
+st1_003007,Tagalog,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,ang nasa larawan ay isang dalaga na kabigha bighani,contentment,sadness,contentment,fixed by image
+st1_003157,Darija,Pointillism/georges-seurat_farm-women-at-work-1883.jpg,اللوحة فيها جوج عيالات لابسين بحال بحال و تيجمعو شي حاجة من واحد الفدان كاملو خضر و صفر,contentment,awe,contentment,fixed by image
+st1_003295,Swahili,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,"Viwanda hivi vinaachilia moshi mweusi angani, wenyeji wako hatarini ya kupata matatizo ya mapafu",sadness,anger,sadness,fixed by image
+st1_003491,Indonesian,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,gambar wanita cantik berkulit putih beersih dan warna rambut yang keabu-abuan sangat terlihat cantik,contentment,awe,contentment,fixed by image
+st1_003591,Swahili,Expressionism/paula-modersohn-becker_breast-feeding-mother.jpg,ukuzi mzuri wa mtoto unahusisha uhusianao wa karibu kati ya mama na mtoto.,contentment,excitement,contentment,fixed by image
+st1_003748,IsiZulu,Impressionism/alfred-sisley_path-near-sevres-1879.jpg,Owesifazane uhamba yedwa endleleni ebukeka iyinde. Empilweni kwesinye isikhathi kubalulekile ukuzimele futhi ilapho khona amandla onawo uwabona khona,contentment,sadness,contentment,fixed by image
+st1_003852,Uzbek,Early_Renaissance/sandro-botticelli_madonna-with-two-angels(1).jpg,Bu ayol uchta egzak onasiga oʻxshaydi u juda ham mehribodek koʻrinadi,contentment,awe,contentment,fixed by image
+st1_003859,Hausa,Realism/camille-corot_saint-andre-en-morvan-1842.jpg,"Wajan yayi kyau ga mutane biyu tsaya kamar suna hira, wajan akwai korayen ciyawa",contentment,amusement,contentment,fixed by image
+st1_003865,Malay,Abstract_Expressionism/ad-reinhardt_yellow-painting-1949.jpg,Lukisan abstrak bertompok-tompok warna kuning. Keadaan berterabur dan selerak,disgust,contentment,disgust,fixed by image
+st1_003931,Yoruba,Abstract_Expressionism/paul-reed_16j-1963.jpg,Yíya òdòdó pẹ́lú àwọ́ ọ̀dà méjì tó súnmọ́ ara wọn tó sì rẹwà,contentment,excitement,contentment,fixed by image
+st1_003958,Indonesian,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,Prajurit dan kuda di dalam gambar berderet dari ukuran terkecil hingga terbesar. Sungguh menggemaskan.,awe,contentment,awe,fixed by image
+st1_004094,Arabic,Pointillism/georges-seurat_farm-women-at-work-1883.jpg,سيدتين يعملان في الحقل في جمع المحاصيل في الصباح الباكر,contentment,awe,contentment,fixed by image
+st1_004151,Igbo,Impressionism/medi-wechsler-dinu_portrait-of-mamut.jpg,Agadi nwoke a nọ n'oche ya wee na-ekiri ebe niile,contentment,excitement,contentment,fixed by image
+st1_004325,Tagalog,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,Mga iba’t ibang kulay na mukhang mga sinulif,awe,excitement,awe,fixed by image
+st1_004485,Kyrgyz,Impressionism/antoine-blanchard_eglise-de-saint-germain-des-pres.jpg,бул сүрөттө шаар аянты бар. ал жерде көп адамдар жүрөт. ал жерде дагы чоң мамлекеттик имарат бар,contentment,amusement,contentment,fixed by image
+st1_004573,Igbo,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,"Ntụtụ nwaanyị a na-acha ntụtụ, ọ chọrọ ihu ya mma. Ihu nwaanyi dị uto ịle anya",contentment,awe,contentment,fixed by image
+st1_004597,Burmese,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,နား လည် ရ ခက် သော ခံ စား မှု မျိုး ရ သည်။,anger,sadness,anger,fixed by image
+st1_004636,Yoruba,Impressionism/john-henry-twachtman_back-of-coney-island.jpg,Omi ńlá tó ya wo ìlú pẹ̀lú àwọn ilé ní olókan kò jòkan,fear,excitement,fear,fixed by image
+st1_004641,Tamil,Symbolism/nicholas-roerich_china-s-heroics-1937.jpg,உயரமான ஓர் மலையின் மேல் ஒருவர் நீளமான ஒரு வாளை வைத்து நின்றுக் கொண்டு இருக்கிறார்,awe,amusement,awe,fixed by image
+st1_004653,Setswana,Northern_Renaissance/pieter-bruegel-the-elder_christ-carrying-the-cross-1564.jpg,Setshaba se e kete bana ba Iseraele mme ba nna mmogo e bile go na le kagiso.,excitement,amusement,excitement,fixed by image
+st1_004666,Arabic,Early_Renaissance/sandro-botticelli_madonna-with-two-angels(1).jpg,سيزن جالسه مع أطفالها وهي سعيده في مشهد جميل,contentment,amusement,contentment,fixed by image
+st1_004868,Vietnamese,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,Đội quân lớn bé sẵn sàng giương mũi giáo chờ đợi kẻ địch.,fear,contentment,fear,fixed by image
+st1_005096,Korean,Symbolism/mikhail-nesterov_st-paphnutius-of-borovsk.jpg,어두운 숲 속의 연못에서 낚시를 하고 있는 사람의 모습이  무섭게 느껴져요.,fear,disgust,fear,fixed by image
+st1_005171,IsiZulu,Early_Renaissance/antonello-da-messina_portrait-of-a-man-1470.jpg,Owesifazane ogqoke ezimnyama zonke ngisho nendawo akuyona imnyama kungenzeka ushonelwe,sadness,fear,sadness,fixed by image
+st1_005182,Burmese,Realism/ivan-shishkin_gathering-storm-1884.jpg,ကောင်း ကင် တွင် တိမ် များ အုံ့ မှိုင်းနေ သည် မှာ မကြာမှီ မုန်တိုင်း ကျ တော့ မည် ဟန် တူ သည်။,fear,awe,fear,fixed by image
+st1_005206,Tagalog,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,Nagliliwanag ang ganda at pagka elegante ng babae sa gitna ng mga kalalakihan na tila siya ang sentro ng atensyon,excitement,awe,excitement,fixed by image
+st1_005207,Turkish,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,"""gece vakti hava sisli ve soğuk caddede yürüken aniden bir patlama meydana gelmiştir"" 96",fear,sadness,fear,fixed by image
+st1_005233,Vietnamese,Baroque/jan-steen_schoolmaster-1665.jpg,Em bé ở ngoài cùng khóc vì bị thầy giáo phạt đòn. Các bạn đang cười nhạo em.,sadness,fear,sadness,fixed by image
+st1_005329,Darija,Realism/camille-corot_saint-andre-en-morvan-1842.jpg,الطابلو فيه راجل و ولد صغير غاديين وسط الغابة سارحين نعجة وحدة,sadness,awe,sadness,fixed by image
+st1_006015,Malay,Impressionism/john-singer-sargent_a-gust-of-wind.jpg,Seorang wanita sedang berjalan di hari yang terik dan berangin.,contentment,fear,contentment,fixed by image
+st1_006210,Yoruba,Expressionism/david-alfaro-siqueiros_portrait-of-dramatist-margarita-urueta-1947.jpg,"Obìnrin náà dá jókòó, o fọwọ́ lẹ́rán, ó nrónú",sadness,contentment,sadness,fixed by image
+st1_006286,Burmese,Realism/edouard-manet_the-head-of-christ.jpg,ခေါင်းမှာ ဒါဏ်ရာ ရနေသော မုတ်ဆိတ်မွှေး နှင့် အမျိုးသား တဦး ပုံ,sadness,amusement,sadness,fixed by image
+st1_006334,Malay,Expressionism/egon-schiele_portrait-of-an-old-man-johann-harms-1916.jpg,lelaki duduk bersandar di kerusi tetapi tigak tegak nampak tidak bermaya,sadness,fear,sadness,fixed by image
+st1_006386,Igbo,Ukiyo_e/utagawa-kuniyoshi_a-fierce-depiction-of-uesugi-kenshin-seated-1844.jpg,Nwoke a yi akwa mara mma mana ihu na anya ya gosiri na obi gbara ya njọ.,anger,sadness,anger,fixed by image
+st1_006424,Yoruba,Post_Impressionism/paul-cezanne_four-bathers-1880.jpg,Ìlú àwọn wèrè ni ìlú àwọn oníhóóhó jẹ́,anger,excitement,anger,fixed by image
+st1_006528,Hindi,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,"कुछ सैनिक साहस से मैदान में युद्ध लड़ने के लिए खड़े हैं, इन्हें देखकर साहस का भाव प्रकट होता है।",awe,excitement,awe,fixed by image
+st1_006553,Tamil,Symbolism/nicholas-roerich_china-s-heroics-1937.jpg,உயர்ந்த மலைக்கு மேல் இருக்கும் கட்டிடத்தில் ஒருவர் வாளை வைத்து நின்றுக் கொண்டு இருக்கிறார்,awe,amusement,awe,fixed by image
+st1_006569,Indonesian,Romanticism/dante-gabriel-rossetti_the-sermon-on-the-mount-1862.jpg,jendela kaca patri yang bergambar sekumpulan orang sedang berdoa dipimpin oleh seorang pria berjubah putih,excitement,contentment,excitement,fixed by image
+st1_006602,Hindi,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,तस्वीर में सिर्फ लकीरें और अंदाज ही कुछ-कुछ बनाया हुआ है,disgust,awe,disgust,fixed by image
+st1_006626,Hausa,Art_Nouveau_Modern/anna-ostroumova-lebedeva_bridge-with-griffins-1922.jpg,"Ga ruwa nan yana kwance gine-gine sun zagaye shi, yanayi zaiyi dadi sosai.",contentment,excitement,contentment,fixed by image
+st1_006635,English,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,The woman is very interested in what the man is saying and reading. This makes me wonder what he is saying.,amusement,contentment,amusement,fixed by image
+st1_006642,Arabic,Impressionism/pierre-auguste-renoir_young-woman-in-a-straw-hat-1901.jpg,تجلب هذه الصورة إحساسًا بعدم اليقين بشأن المستقبل,contentment,sadness,contentment,fixed by image
+st1_006731,Hindi,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,"""बहुते विशाल घोड़े के पास बैठा एक बहुत बड़ा योद्धा जो अपने भले से दुश्मन पर आक्रमण के लिए तैयार है और उसके नजदीक खड़े बेहद छोटे सैनिक।  "" 149",awe,excitement,awe,fixed by image
+st1_006918,Arabic,Early_Renaissance/sandro-botticelli_madonna-with-two-angels(1).jpg,صورة لامراءة وسيمه تحمل ابناءها تعطي انطباع بالحنان,contentment,amusement,contentment,fixed by image
+st1_006932,Swahili,Expressionism/david-alfaro-siqueiros_portrait-of-dramatist-margarita-urueta-1947.jpg,"ishara za mwili zinaonyesha binti huyu amekasirika, hata amejishika kwenye tama.",sadness,anger,sadness,fixed by image
+st1_007022,Igbo,Impressionism/egon-schiele_melon-1905.jpg,Ihe dị ebe a dịka mkpụrụ ihe ubi. Ọ bụrụ ibu nke ukwuu.,contentment,awe,contentment,fixed by image
+st1_007043,Malay,Minimalism/martin-barre_66-7-a-1966.jpg,tali di tengah tengah mengganggu pandangan dengan adanya contengan di tepi tepi,awe,fear,awe,fixed by image
+st1_007108,Kinyarwanda,Impressionism/alfred-sisley_path-near-sevres-1879.jpg,Akayira kari kunyuramo umuntu gakikijwe n'ibiti byinshi.,contentment,fear,contentment,fixed by image
+st1_007120,Hausa,Minimalism/mark-rothko_no-5-1964.jpg,Yayi min kamance ceniya da duhun dare shi yasa ya bani Sha'awa,contentment,amusement,contentment,fixed by image
+st1_007253,Uzbek,Naive_Art_Primitivism/david-burliuk_a-girl-watering-horse.jpg,Bu qizaloq juda ham maftunkor uslubda tasvirlanganligi va uning oldidagi toychoqning o‘zgacha uslubda turishi kishini o'zgacha emotsiyalarga olib keladi,excitement,awe,excitement,fixed by image
+st1_007254,Arabic,Early_Renaissance/carlo-crivelli_two-apostles-1475.jpg,شيخان كبيران يقفان بجانب بعضهما رغم اختلاف الأديان الا أنهم متحابين,contentment,awe,contentment,fixed by image
+st1_007398,Indonesian,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,Pemandangan tersebut terlihat seperti langit malam yang menyala karena tersorot kobaran api.,fear,awe,fear,fixed by image
+st1_007413,Swahili,Impressionism/egon-schiele_melon-1905.jpg,"Matunda yameoza hadi yanafuja maji, bila shaka nyumba inanuka, huenda wakaaji walizisahau.",sadness,fear,sadness,fixed by image
+st1_007424,Malay,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Contengan abstrak dengan dakwat hitam seperti ledakan emosi yang diterjemahkan ke dalam bentuk lukisan.,fear,sadness,fear,fixed by image
+st1_007480,English,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,the bright colors and boxy shapes make this seem very lively and I get glimpses of a city in the shapes.,excitement,contentment,excitement,fixed by image
+st1_007701,Kazakh,Minimalism/mark-rothko_no-5-1964.jpg,"Қара түстегі сурет.қараңғылық, қиыншылық сезімі сезілді.Қара түс болған үшін.",awe,sadness,awe,fixed by image
+st1_007767,Emakhuwa,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,Kiri otteliua murima muaha wa conniaca yookissivela vantxene,excitement,contentment,excitement,fixed by image
+st1_008025,Tagalog,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,"Isang bata na may kasamang dalawang tao, sa harap niya isang lalaking may hawak na libro.",excitement,sadness,excitement,fixed by image
+st1_008158,Uzbek,Impressionism/medi-wechsler-dinu_portrait-of-mamut.jpg,Inson juda ham oʻzgacha hislarni manashu rasmda sezadi,awe,excitement,awe,fixed by image
+st1_008308,Malay,Abstract_Expressionism/ad-reinhardt_yellow-painting-1949.jpg,Warna kuning telah digunakan dengan corak yang rawak,awe,excitement,awe,fixed by image
+st1_008379,Yoruba,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,Àwòrán ibi to dúdú kirí kirí àti Pupa ní etí re,fear,amusement,fear,fixed by image
+st1_008459,IsiZulu,Color_Field_Painting/charles-hinman_untitled-1972.jpg,Isithombe asijwayelekile emsebenzini wobuciko kodwa obomvu wumbala othandekayo njengombala obusayo. lokhu kuyangijabulisa,excitement,amusement,excitement,fixed by image
+st1_008516,Turkish,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Siyah ve kalın çizgiler anlamsız bir bütünlük oluşturuyor.,disgust,awe,disgust,fixed by image
+st1_008591,Igbo,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,"Na agbanyeghị na nwaanyị a ejighị ọtụtụ ihe chọọ onwe ya mma, mma ya pụtara ịhe",excitement,awe,excitement,fixed by image
+st1_008616,Malay,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,perempuan berambut warna kelabu tersenyum memandang kehadapan memakai gaun merah,contentment,excitement,contentment,fixed by image
+st1_008636,Arabic,Abstract_Expressionism/vasile-dobrian_panopticum-1982.jpg,اشكال ملونة متداخلة وممتزجه بصوره زاهية وشكل متناسق باللون اللبني,awe,excitement,awe,fixed by image
+st1_008768,Yoruba,Romanticism/paul-cezanne_rock-in-the-forest-of-fontainbleau-1868.jpg,"Ìyàtọ̀ gédégbé wà láàrin òdòdó náà àti àpáta dúdú náà, àpáta náà rí bí ẹni wípé ó dọ̀tí",disgust,contentment,disgust,fixed by image
+st1_008780,Tamil,Minimalism/mark-rothko_no-5-1964.jpg,பார்ப்பதற்கு சந்தூரங்கமான வடிவில் கரு நிலத்திலும்  ஊதா நிறத்திலும்  காணப்படுகிறது.,awe,contentment,awe,fixed by image
+st1_008786,Kinyarwanda,Expressionism/paula-modersohn-becker_breast-feeding-mother.jpg,Ishusho igaragaza umugore wicaye yonsa umwana isura igaragara nk'iy'umuntu ubabaye.,sadness,contentment,sadness,fixed by image
+st1_008794,Vietnamese,Symbolism/nicholas-roerich_china-s-heroics-1937.jpg,"Người đàn ông có dáng hình to lớn, trông không kém cạnh Vạn Lý Trường Thành bên dưới.",awe,contentment,awe,fixed by image
+st1_008814,IsiXhosa,Expressionism/egon-schiele_portrait-of-an-old-man-johann-harms-1916.jpg,"Tsi, akadinwanga ufile utatomkhulu lo, inoba sedinwe nazizinto ezi zasemhlabeni",sadness,fear,sadness,fixed by image
+st1_008931,Burmese,Baroque/aelbert-cuyp_panoramic-landscape-with-shepherds-sheep-and-a-town-in-the-distance-1644.jpg,တောအုပ် အနီး ဆိတ်များ နှင့် ဆိတ်ကျောင်း နေသော ဆိတ်ကျောင်းသား ၂ယောက်,contentment,amusement,contentment,fixed by image
+st1_008943,Darija,Impressionism/antoine-blanchard_eglise-de-saint-germain-des-pres.jpg,هادي مدينة اوروبية طايحة فيها الشتا مسيتقاها,contentment,sadness,contentment,fixed by image
+st1_008966,Setswana,Post_Impressionism/periklis-vyzantios_landscape-delphi-1942.jpg,Setlhare se se lenv fa letlhakoreng la moja se na le matlhare mme dikutu tsa teng di lebega e kete matlhare a sona ke a masweu kgotsa ga a teng etswa a le teng e bile a le matala.,awe,amusement,awe,fixed by image
+st1_009018,Kyrgyz,Pointillism/georges-seurat_farm-women-at-work-1883.jpg,бул сүрөттө ак кийим кийген эки киши жашыл талаада иштеп жатат,amusement,contentment,amusement,fixed by image
+st1_009022,Uzbek,Pointillism/georges-seurat_farm-women-at-work-1883.jpg,Ayollar qizg’in mehnati tasvirlangan kompozitsiya o’ziga hos ishlangan. Noodatiy nimadir uchratish mushkul.,contentment,excitement,contentment,fixed by image
+st1_009207,Igbo,Ukiyo_e/utagawa-kuniyoshi_a-fierce-depiction-of-uesugi-kenshin-seated-1844.jpg,"Uwe agha onyeagha nke a, na ogologo mma agha ya, karịrị akarị",amusement,fear,amusement,fixed by image
+st1_009444,Darija,Color_Field_Painting/charles-hinman_untitled-1972.jpg,اللوحة فيها متوازيات مستطيلات واحد كبير و ج صغار,awe,contentment,awe,fixed by image
+st1_009551,Kinyarwanda,Early_Renaissance/sandro-botticelli_madonna-with-two-angels(1).jpg,Umubyeyi wambaye imyenda y'ubururu n'umutuku arakina n'uruhinja ari kumwe b'inshuke ebyiri,contentment,amusement,contentment,fixed by image
+st1_009859,English,Ukiyo_e/utagawa-kuniyoshi_a-fierce-depiction-of-uesugi-kenshin-seated-1844.jpg,"A samurai dressed in his regalia, contemplates his life as a brave warrior.",awe,contentment,awe,fixed by image
+st1_009961,IsiNdebele,Expressionism/egon-schiele_portrait-of-an-old-man-johann-harms-1916.jpg,Iqhegu elidala elihlezi esitulweni bulala lembethe ijasi ebonakala isilaphazekile,sadness,contentment,sadness,fixed by image
+st1_010097,Korean,Color_Field_Painting/frank-stella_sabra-iii-1967.jpg,잘린 오렌지의 형태를 띄고 있는 모습이 마치 관람차를 연상시켜요.,amusement,disgust,amusement,fixed by image
+st1_010201,Hausa,Realism/ilya-repin_at-dominic-s-1887.jpg,Babban gurin taro ya cika da manyan mutane a zaune a gaban tebur.,contentment,awe,contentment,fixed by image
+st1_010411,IsiZulu,Realism/mikhail-nesterov_old-painter-1884.jpg,Intonbazane ime phezu kwesitulo ayigqokile ngoba umkhulu uyayipenda ephepheni.,amusement,excitement,amusement,fixed by image
+st1_010444,Hausa,Impressionism/octav-bancila_can-cu-flori-de-c-mp-1930.jpg,Launikan furanni suna kyau sosai gasu an jere su a cikin tukunyar fure,excitement,amusement,excitement,fixed by image
+st1_010456,Swahili,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,jinsi inavyopendeza kumwona binti huyu mrembo alivyojipamba kwa njia yenye  kuvutia!,excitement,awe,excitement,fixed by image
+st1_010521,Igbo,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Ihe nke a na gburugburu ya adịghị mma n'anya,disgust,sadness,disgust,fixed by image
+st1_010536,Burmese,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,သောင်စပ် တစ်ခုအား လှေကြီးတစ်စင်း ဆိုက်ရောက်လာကာ လူအများ ဆင်းလာပြီး ခန နားခို နေကြဟန် တူသည်။,excitement,awe,excitement,fixed by image
+st1_010538,Arabic,Impressionism/john-henry-twachtman_back-of-coney-island.jpg,مجموعه من الاشجار على بركه فى الصحراء,awe,amusement,awe,fixed by image
+st1_010691,English,High_Renaissance/pietro-perugino_trinity-and-six-saints.jpg,"Very angelic and well made people, looks very organized and like something in a church.",awe,contentment,awe,fixed by image
+st1_010937,Setswana,Symbolism/mikhail-nesterov_st-paphnutius-of-borovsk.jpg,Monnamogolo o bontsha a kokometse le fa e le gore ditlhapi ga di tshwarege.,sadness,excitement,sadness,fixed by image
+st1_010940,Korean,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,털실들이 엉켜 있는 듯한 추상은 율동감이 있고 음악에 맞추어 움직이는 듯 리듬감이 느껴진다.,excitement,amusement,excitement,fixed by image
+st1_011004,Hausa,Realism/ivan-shishkin_gathering-storm-1884.jpg,Gurin yayi kyau sosai saboda koren launi daga tsirrai da ƙananan bishiyoyi.,excitement,contentment,excitement,fixed by image
+st1_011055,Igbo,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,Ọmarịcha nwa ada nke a kere akwa na ukwu ya,excitement,awe,excitement,fixed by image
+st1_011106,Igbo,Impressionism/medi-wechsler-dinu_portrait-of-mamut.jpg,Nwoke a kpuru isi. Mkpụrụ anya oji ya anaghị egosi.,sadness,disgust,sadness,fixed by image
+st1_011196,Turkish,Art_Nouveau_Modern/andrei-ryabushkin_illustration-for-the-coronation-album.jpg,Saraya ve sarayda olan olaylara tepkili olan halkın yaklaşmasına izin verilmiyor.,awe,fear,awe,fixed by image
+st1_011265,IsiZulu,Romanticism/thomas-cole_sunny-morning-on-the-hudson-river-1827.jpg,"Intaba ephakeme kuhle kweMount Kilimanjaro, le ntaba imbethe amafu kanti amanye ahamba okhalweni lwayo",awe,contentment,awe,fixed by image
+st1_011453,Arabic,Impressionism/alfred-sisley_landscape-at-louveciennes.jpg,النباتات و الأشجار الكثيفة تضيف طاقة إيجابية وارتياح,contentment,awe,contentment,fixed by image
+st1_011455,Korean,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,비록 남루하고 화려하지 않은 마을 이지만 모락모락 피어나는 연기는 그속에서 열심히 삶을 일구고 있는 마을 사람들이 생각난다.,contentment,amusement,contentment,fixed by image
+st1_011529,Korean,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,"왼쪽 상단에 붉은 색으로 그린 성과, 오른쪽 하단에 초록색으로 그린 계단 난간만 남겨둔채 다른 모든 곳을 검정색 물감이 덮어서 망친듯하다",disgust,sadness,disgust,fixed by image
+st1_011579,Tagalog,Minimalism/mark-rothko_no-5-1964.jpg,"Purong itim ang imahe, at walang kahit na anong ibang kulay.",fear,sadness,fear,fixed by image
+st1_011604,Burmese,Minimalism/imi-knoebel_weiss-und-schwarz-4-2009.jpg,စတုရန်း ကွက်ငယ်များ ဆက်ကာ အပေါင်းပုံစံ အဖြူနှင့် အမည် နှစ်မျိုး ယှဉ်ပြ ထားရှိသည်။,awe,excitement,awe,fixed by image
+st1_011794,Uzbek,Realism/mikhail-nesterov_old-painter-1884.jpg,Bu rassom nimadir chizayotganga oʻxshaydi u yana bir sanʼat asarini yaratish bilan band,contentment,excitement,contentment,fixed by image
+st1_011873,Hausa,Early_Renaissance/giovanni-bellini_madonna-with-child-1455.jpg,Ya bani Jin dadi sabida yadda yarinyar ke tsaye a gaban manta zanen yayi,contentment,amusement,contentment,fixed by image
+st1_011898,Emakhuwa,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,Muthiana olle khoreere oreerya vanxene ni vo ohima wiira athiana apwaneliiweke.,contentment,excitement,contentment,fixed by image
+st1_011943,English,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,The sight of many smoke stacks on the buildings remind me of the  smog of the industrial revolution.,sadness,contentment,sadness,fixed by image
+st1_011964,Indonesian,Impressionism/egon-schiele_melon-1905.jpg,gambar buah labu yang sangat realistis dan lekukan kain juga menambah realistis gambar tersebut,contentment,awe,contentment,fixed by image
+st1_011989,IsiZulu,Impressionism/octav-bancila_can-cu-flori-de-c-mp-1930.jpg,"Izimbali zivamile ukuthi zibe nemibalabala eyahlukene njengale ekulomdwebo, enomubala obomvu, ophuzi, omuhlophe njalonjalo.",contentment,awe,contentment,fixed by image
+st1_012044,Setswana,Minimalism/imi-knoebel_weiss-und-schwarz-4-2009.jpg,Mmala o mosweu o lebega o tlisa lesedi mo mmaleng o montsho.,contentment,excitement,contentment,fixed by image
+st1_012096,Igbo,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,Ụlọ ọrụ ndị a na akwụ ahụrụ ọkụ pụrụ ịkpata ọrịa,sadness,awe,sadness,fixed by image
+st1_012169,Indonesian,Realism/camille-corot_saint-andre-en-morvan-1842.jpg,Seorang pria terlihat memarahi anak perempuan penggembala karena membiarkan babinya lepas dari pengawasan.,sadness,anger,sadness,fixed by image
+st1_012189,Igbo,Abstract_Expressionism/paul-reed_16j-1963.jpg,O yiri ime tomato e gbuwara ụzọ abụọ,awe,contentment,awe,fixed by image
+st1_012269,Kyrgyz,Minimalism/mark-rothko_no-5-1964.jpg,"бул сүрөттө чоң көк чарчы бар, башка эч нерсе жок",disgust,amusement,disgust,fixed by image
+st1_012484,Thai,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,พี่ชายกําลังเล่าเรื่องให้น้องสาวฟังและน้องสาวมีความสุขมาก,contentment,amusement,contentment,fixed by image
+st1_012628,Vietnamese,Color_Field_Painting/morris-louis_beta-lambda-1961.jpg,Những đường sọc xiên hướng về cuối bức tranh mở ra một không gian khoáng đạt.,awe,contentment,awe,fixed by image
+st1_012669,Darija,Post_Impressionism/paul-cezanne_four-bathers-1880.jpg,الطابلو فيه ربعة ديال العيالات عريانين في وسط الغابة,disgust,awe,disgust,fixed by image
+st1_012699,Tagalog,Minimalism/imi-knoebel_weiss-und-schwarz-4-2009.jpg,"Ang kulay puti ay sumisimbolo sa kadalisayan at kawalang muwang samantalang at itim ay sumisimbolo sa misteryo,",awe,fear,awe,fixed by image
+st1_012782,Burmese,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,ပန်းတပွင့် ပန်ကာ သစ်ရွက် လေးများ ကိုင်ထားသော ခေတ်သစ် အမျိုးသမီး တစ်ဦး,amusement,contentment,amusement,fixed by image
+st1_012816,Burmese,Rococo/giovanni-battista-tiepolo_last-communion-of-st-lucy-1748.jpg,"""လဲကျသွားသူအား ငုံ့ကြည့်နေသည့် သူ၏ဝိညာဥ◌်အား မြင်တွေ့ရသောကြောင့် "" 178",awe,fear,awe,fixed by image
+st1_012820,Tagalog,Post_Impressionism/maurice-prendergast_summer-outing.jpg,ang lalaki at babae ay sabay na naliligo sa ilog,contentment,amusement,contentment,fixed by image
+st1_012829,English,Realism/aleksey-savrasov_steppe-day-1852.jpg,"Reminds me of something you would see at a Zoo, Vet's Office, or even in someone's house.",contentment,amusement,contentment,fixed by image
+st1_012897,Turkish,Art_Nouveau_Modern/ivan-bilibin_illustration-for-the-russian-fairy-story-white-duck-1902(1).jpg,"""yaşlı kadın gölete giren ördeğini sudan çıkarmaya çalışıyor gibi görünüyor."" 273",contentment,sadness,contentment,fixed by image
+st1_013032,Yoruba,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,Orisirisii àwòrán lójú kan ti kò yẹ ní,disgust,anger,disgust,fixed by image
+st1_013059,Hausa,Impressionism/john-singer-sargent_a-gust-of-wind.jpg,"Matar tasa kaya masu kyau har da hula, yana tafiya a lambu tana jin dadi.",excitement,contentment,excitement,fixed by image
+st1_013160,Uzbek,Realism/ivan-shishkin_gathering-storm-1884.jpg,Bu huddi zulmatga choʻmgan oʻrmonga oʻxshaydi ayniqsa kunni yorugʻi tushmayotgan joylari,fear,sadness,fear,fixed by image
+st1_013175,English,Post_Impressionism/istvan-ilosvai-varga_pumping-the-well-1957.jpg,"The hazy, blotted lines and colors bleed darkness down from the sky onto the house and trees.",fear,sadness,fear,fixed by image
+st1_013296,Indonesian,Early_Renaissance/carlo-crivelli_two-apostles-1475.jpg,Wajah kedua pria tersebut tampak ekspresif. Sepertinya mereka sedang bergosip.,amusement,fear,amusement,fixed by image
+st1_013303,Korean,Naive_Art_Primitivism/david-burliuk_a-girl-watering-horse.jpg,한 소녀와 말의 모습이 자연스러워 보이지는 않으나 행복하고 즐겁게 느껴진다.,amusement,contentment,amusement,fixed by image
+st1_013342,Arabic,Impressionism/antoine-blanchard_eglise-de-saint-germain-des-pres.jpg,كثير من الناس يمشون في أرجاء المدينة وغالبا ما يتسوقون ويوجد بها بعض الأحصنة.,contentment,awe,contentment,fixed by image
+st1_013394,Hausa,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,Hoton baiyi tsari ba kuma an haɗa launi daban-daban da basu dace ba.,disgust,anger,disgust,fixed by image
+st1_013542,IsiZulu,Early_Renaissance/benozzo-gozzoli_the-dance-of-salome-detail-1462-1.jpg,"Lapha kudekwe itafula, izinkomishi zokuphuza iwayini ziphezu kwetafula, nesidlo esipendwe ngokuphuzi esisetafuleni kanjalo nomcengezi obukeka unokuya ngasethunjini.",amusement,contentment,amusement,fixed by image
+st1_013592,Burmese,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,ရွက်လှေများ ဆောက်လုပ် ထားသည်ကို ကြည့်ခြင်းဖြင့် ရှေးခေတ် ကို ရေးဆွဲ ထားသည်ဟု ခံစားရစေသည်။,excitement,awe,excitement,fixed by image
+st1_013846,Tamil,Realism/camille-corot_souvenir-of-riva.jpg,இரு பக்கமும் மரங்களுக்கு இடையில் ஓடிக் கொண்டு இருக்கும் நீரோடையில் இருவர் படகில் சென்றுக் கொண்டு இருக்கிறார்கள்,contentment,amusement,contentment,fixed by image
+st1_013919,Darija,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,واحد البنت غزالة لابسة كسوة عريانة من السدر دايرا وردة غوز في شعرها,excitement,contentment,excitement,fixed by image
+st1_013978,Igbo,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,Ọnọdụ ndị a n'ebe a gosipụtara na ihe adịghị mma,sadness,anger,sadness,fixed by image
+st1_014033,Uzbek,Minimalism/imi-knoebel_weiss-und-schwarz-4-2009.jpg,Bu asardan deyarli xech narsa tushunolmadim. Zerikarliroq shakl va ranglar ketma ketligi,awe,sadness,awe,fixed by image
+st1_014236,IsiZulu,Early_Renaissance/benozzo-gozzoli_the-dance-of-salome-detail-1462-1.jpg,"Kubukeka ngathi basemucimbini wenkosi, kodwa itafula lishoda ngezihlalo.",excitement,contentment,excitement,fixed by image
+st1_014329,Yoruba,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,Ẹrù jángan jàngan nílẹ̀ bíi ẹrùu wèrè tí kò ní ètò,disgust,sadness,disgust,fixed by image
+st1_014378,Indonesian,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,"lukisan coretan garis bersambung dengan latar belakang berwarna hitam dan garis berwarna kuning, merah, dan putih",awe,contentment,awe,fixed by image
+st1_014415,Igbo,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,Etu e si hasasi̼a ngwongwo ndị a na-asọ oyi n'anya,disgust,fear,disgust,fixed by image
+st1_014483,English,Abstract_Expressionism/richard-diebenkorn_sausalito-1.jpg,I see a cat face down and it looks like it is dead,disgust,fear,disgust,fixed by image
+st1_014573,Uzbek,Realism/jean-francois-millet_dandelions-1868.jpg,Momaqaymoqlar gullayotgan tasvir huddi bahorni eslatmoqda  va u yerdagi ranglarning yorqinligi kayfiyatni koʻtarmoqda,excitement,contentment,excitement,fixed by image
+st1_014769,Hindi,Abstract_Expressionism/richard-diebenkorn_sausalito-1.jpg,एक अजीब सी पेंटिंग जिसके बीच में एक बड़ी मधुमक्खी के जैसी आकृति बनी हुई है।,disgust,awe,disgust,fixed by image
+st1_014805,Malay,Post_Impressionism/paul-cezanne_four-bathers-1880.jpg,"""Seorang lelaki memegang ular dan kelihatan tiga orang wanita yang tidak berpakaian di dalam hutan."" 37",disgust,fear,disgust,fixed by image
+st1_014955,IsiZulu,Baroque/bartolome-esteban-murillo_the-toilette-1675.jpg,Lo gogo uluka izinwele zomzukulu wakhe elungiselela ikhonsathi esikoleni,excitement,amusement,excitement,fixed by image
+st1_014989,Kyrgyz,Realism/aleksey-savrasov_steppe-day-1852.jpg,бул сүрөттө абдан чоң талаа бар. ал жерде бир гана жаныбар турат,sadness,fear,sadness,fixed by image
+st1_015072,Hindi,Impressionism/john-singer-sargent_charles-deering-1917.jpg,यह बूढ़ा आदमी समुद्र किनारे बैठे लोग उठा रहा है,contentment,sadness,contentment,fixed by image
+st1_015088,Yoruba,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Wọn fi àwọ̀ dúdú kọ Nǹkan tí kò ní ìtumọ̀ sí orí àwọ̀ funfun,disgust,anger,disgust,fixed by image
+st1_015158,IsiXhosa,Impressionism/antoine-blanchard_eglise-de-saint-germain-des-pres.jpg,Isakhiwo ezivele ngasemva ozidlala indima enkulu ekuthandekeni  komfanekiso,excitement,contentment,excitement,fixed by image
+st1_015395,Igbo,Impressionism/octav-bancila_can-cu-flori-de-c-mp-1930.jpg,"N'ịme ịte a, e nwere okooko ọcha, edo, nakwa nke uhịe",excitement,awe,excitement,fixed by image
+st1_015456,Uzbek,High_Renaissance/pietro-perugino_trinity-and-six-saints.jpg,Surat juda tushunarsiz va unda huddi ayolni malikadek oʻlganlar orasida kimdir podshoxdek ma'no berayotgandek,awe,sadness,awe,fixed by image
+st1_015615,Yoruba,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,Kọ́lọkọ̀lọ bí ìgbà tí ènìyàn ya aràn nìkan dípò ìgbẹ́,disgust,sadness,disgust,fixed by image
+st1_015671,Thai,Impressionism/john-henry-twachtman_back-of-coney-island.jpg,เมืองที่อยู่ห่างไกลจะจมอยู่ใต้น้ำทะเลในไม่ช้า,sadness,contentment,sadness,fixed by image
+st1_015872,Korean,Northern_Renaissance/pieter-bruegel-the-elder_christ-carrying-the-cross-1564.jpg,많은 사람들이 전쟁이 나서 피난을 가듯 떼를 지어 줄을 서서 어디론가 가고 있다,fear,sadness,fear,fixed by image
+st1_016008,Setswana,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,"Maru a ntshofetse, sekepe se segolo se eme, go lebega e kete batho ba ipaakanyetsa go palama",contentment,fear,contentment,fixed by image
+st1_016045,Darija,Pointillism/georges-seurat_farm-women-at-work-1883.jpg,جوج عيالات محنيين كيخدمو في الارض وسط الربيع و والورد,contentment,excitement,contentment,fixed by image
+st1_000134,Emakhuwa,Realism/isaac-levitan_in-the-forest-at-autumn-1894.jpg,Okissivela woona miri iyo sinkhala wira etakua enthueliwa ni attu ni anamuane,amusement,amusement,excitement,broken by image
+st1_000141,Vietnamese,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,"Những sắc màu tươi sáng gợi lên quang cảnh đường phố vui tươi, sống động.",contentment,contentment,amusement,broken by image
+st1_000236,Uzbek,Color_Field_Painting/frank-stella_sabra-iii-1967.jpg,Bu pardalar yoki qandaydir saxna ochilishiga dekarativni narsalarni eslatmoqda,contentment,contentment,awe,broken by image
+st1_000247,Yoruba,Early_Renaissance/antonello-da-messina_portrait-of-a-man-1470.jpg,"Irun ọmọkùnrin náà pọ́n bí omi ọsàn,ẹ̀rín ẹnu rẹ̀ tún dára",contentment,contentment,sadness,broken by image
+st1_000285,Korean,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,전쟁중인 것 처럼 보여요. 무기를 들고 숨어 있는 사람들과 어두운 분위기가 맞물려 무서워요.,disgust,disgust,fear,broken by image
+st1_000412,Tamil,Minimalism/mark-rothko_no-5-1964.jpg,இரவு நேரத்தில் வீட்டின் ஜன்னலில் இருத்து வானத்தை பார்ப்பது போல் இருக்கிறது,contentment,contentment,disgust,broken by image
+st1_000418,Turkish,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Kendi düşünceleri içinde boğulmaya başlamış bir adam gibi görünüyor.,sadness,sadness,awe,broken by image
+st1_000867,Burmese,Minimalism/martin-barre_66-7-a-1966.jpg,အမဲရောင်အား သုံးပြီး ရေးဆွဲ ထားသည်မှာ တမူ ထူးခြား ပြီး လက်ရာမြောက်သည်။,excitement,excitement,awe,broken by image
+st1_000990,Igbo,Post_Impressionism/istvan-ilosvai-varga_pumping-the-well-1957.jpg,Ọnwa na-acha gbaa n'abalị nke a mere ka ịhe dịrị,excitement,excitement,fear,broken by image
+st1_001292,Setswana,Early_Renaissance/carlo-crivelli_two-apostles-1475.jpg,Bannabagolo ba ba le babedi e kete ba ngangisana ka ga sengwe.,amusement,amusement,sadness,broken by image
+st1_001447,Thai,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,ฝนจะตกทันทีและไม่ควรออกเรืออีก,fear,fear,contentment,broken by image
+st1_001461,Igbo,Abstract_Expressionism/ad-reinhardt_yellow-painting-1949.jpg,Kọlọ edo na ọcha dị n'eserese a chetaara m uwe nne m.,contentment,contentment,disgust,broken by image
+st1_001481,Tagalog,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,Makinis ang puti at porselanang balat ng babae. Ang kaniyang kasuotang may guhit-guhit bna kulay bughaw at puti ay bumagay rin sa kaniyang katawan.,awe,awe,excitement,broken by image
+st1_001551,Yoruba,Art_Nouveau_Modern/ivan-bilibin_illustration-for-the-russian-fairy-story-white-duck-1902(1).jpg,Pẹ́pẹ́yẹ ìyá arúgbó náà kó sómi nígbàtí ìyá náà tó wọ aṣọ pupa ń wà wọ́ síi ṣùgbọ́n pẹ́pẹ́yẹ kò padà,sadness,sadness,anger,broken by image
+st1_001612,Indonesian,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,lukisan seorang wanita mengenakan gaun cokelat berkerah pendek dengan rambu kaku,excitement,excitement,contentment,broken by image
+st1_001829,IsiNdebele,Baroque/bartolome-esteban-murillo_the-toilette-1675.jpg,"Umma onetjhejo emntwaneni uletha ithemba ephasini, kutjho khona bona umntwana lo uzokukhula ngethando njengombana abonakala atjhaphulukile emoyeni.",contentment,contentment,excitement,broken by image
+st1_002012,Korean,Northern_Renaissance/albrecht-durer_the-sudarium-of-st-veronica-1510.jpg,보자기에 나타난 가시 덩쿨을  머리에 쓴 고통스러운 남성이 모두에게 매우 소중한 사람인 듯 하다.,sadness,sadness,awe,broken by image
+st1_002140,Kyrgyz,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,чоң кемеге бир нерсе болгон окшойт. көп адамдар аны жээктен карап жатышат,fear,fear,amusement,broken by image
+st1_002234,Swahili,Abstract_Expressionism/paul-reed_16j-1963.jpg,Rangi nyekundu umetumiwa sana mchoro unaonekana kama matone ya damu.,fear,fear,awe,broken by image
+st1_002315,Kinyarwanda,Realism/jean-francois-millet_dandelions-1868.jpg,Ifoto igaragaza ahantu mu busitani hari indabo nziza zifite ibara ry'umweru n'umugondo.,contentment,contentment,excitement,broken by image
+st1_002587,Swahili,Impressionism/john-henry-twachtman_back-of-coney-island.jpg,sehemu kubwa ya eneo hili iliathiriwa na moto mkubwa uliochoma vitu vingi.,sadness,sadness,fear,broken by image
+st1_002775,Chinese,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,横七竖八黄色的，红色的形状好像是热闹的集市，又好像是繁忙的街道。,contentment,contentment,awe,broken by image
+st1_002874,Kinyarwanda,Baroque/aelbert-cuyp_panoramic-landscape-with-shepherds-sheep-and-a-town-in-the-distance-1644.jpg,Ishusho igaragaza abashumba babiri bahagararanye ahantu ku ibuye rinini ihino yabo hari intama baragiye.,contentment,contentment,excitement,broken by image
+st1_002930,Darija,Minimalism/imi-knoebel_weiss-und-schwarz-4-2009.jpg,البيض و الكحل تاييعني ان الحياة فيها الزوين و الخايب,contentment,contentment,awe,broken by image
+st1_002979,Swahili,Realism/viktor-vasnetsov_entertainment.jpg,"Babu anasoma gazeti kwa uangalifu,anasisimuliwa sana na habari",excitement,excitement,contentment,broken by image
+st1_002996,Yoruba,Post_Impressionism/henri-matisse_the-path-in-the-bois-de-boulogne-1902.jpg,Òpópónà tóóró tí wọn ṣe dáadáa tí igi wa ní apá kení àti èkejì,excitement,excitement,contentment,broken by image
+st1_003284,IsiXhosa,Baroque/rembrandt_batavernas-trohetsed-1662.jpg,Umfanekiso undibonisa uThixo nabafundi bakhe besitya isidlo sasebusuku kwaye baphethe nemela.,contentment,contentment,excitement,broken by image
+st1_003362,Malay,Impressionism/pierre-auguste-renoir_woman-s-head-5.jpg,Lelaki berambut pendek dan berbelah tengah menelengkan kepalanya,contentment,contentment,sadness,broken by image
+st1_003513,Igbo,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,"Ọnọdụ nke agadi nwaanyị, uwe ya nakwa ntutu isi ya tinyere gburugburu ya nke na-acha ndò gosipụtara ìhè ọma",excitement,excitement,contentment,broken by image
+st1_003547,Malay,Abstract_Expressionism/walter-battiss_abstract-composition.jpg,"""mainan warna yang ceria seolah olah pasar malam dipandang dari atas"" 23",excitement,excitement,amusement,broken by image
+st1_003595,Tagalog,Early_Renaissance/benozzo-gozzoli_the-dance-of-salome-detail-1462-1.jpg,Mahigpit na hawak hawak ng lalaki ang kutsilyo sa nakayulon nitong kamay habang masamang nakatingin sa kaniyang harapan,fear,fear,anger,broken by image
+st1_003655,IsiZulu,High_Renaissance/pietro-perugino_trinity-and-six-saints.jpg,isithombe siyangijabulisa ngoba ngezansi kukhona uMariya ophethe ingane uJesu emathangeni phezulu nguJesu esihlalweni seNkosi yamakhosi lokhu kuyangijabulisa kakhulu,amusement,amusement,excitement,broken by image
+st1_003762,Burmese,Impressionism/claude-monet_zaandam-little-bridge.jpg,အိမ် ဆောက်ထားသည်မှာ အလွန် လှပ သည်။ သစ်ပင်များ ဝန်း ရံ နေ ပြီး အိမ် ရှေ့ တွင် တံတားလေး ထိုးသည်မှာ နေချင်စဖွယ် ကောင်း လှ သည်။,awe,awe,excitement,broken by image
+st1_003790,Yoruba,Art_Nouveau_Modern/andrei-ryabushkin_illustration-for-the-coronation-album.jpg,Aṣọ pupa tí àwọn ènìyàn kan wọ̀ pọ́n fòò bí ẹ̀jẹ̀,sadness,sadness,disgust,broken by image
+st1_003855,Igbo,Realism/viktor-vasnetsov_entertainment.jpg,Ihe nwoke nọ n'eserese a na-agụ na-eme ya obi aṅụrị. Ihu bụ ya sọ ọchị.,excitement,excitement,contentment,broken by image
+st1_003965,Tagalog,Baroque/rembrandt_batavernas-trohetsed-1662.jpg,Mga lalaking may hawak ng espada ang nakapaligid sa mesa kulay dilaw na may pula ang paligid.,fear,fear,sadness,broken by image
+st1_004055,Hausa,Post_Impressionism/periklis-vyzantios_landscape-delphi-1942.jpg,"An fitar da hanya ta cikin tsaunikan, tsaunin kuma yana da tsayi",contentment,contentment,awe,broken by image
+st1_004076,Darija,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,الناس واقفين قدام البحر و كيشوفو في واحد الباطو مقلوب حدا الرملة,awe,awe,excitement,broken by image
+st1_004104,Swahili,Impressionism/antoine-blanchard_eglise-de-saint-germain-des-pres.jpg,"Gari la farasi lina farasi watatu weupe, waliobebwa wana safari yenye starehe sana",contentment,contentment,excitement,broken by image
+st1_004126,Tagalog,Symbolism/mikhail-nesterov_st-paphnutius-of-borovsk.jpg,Nag-iisa anglalaking mangisda sa kalagitnaan ng madilim at malwak na kagubatan.,sadness,sadness,fear,broken by image
+st1_004134,Vietnamese,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,Ngựa và người mặc giáp đang sẵn sàng chiến đấu.,contentment,contentment,fear,broken by image
+st1_004242,Arabic,Baroque/rembrandt_batavernas-trohetsed-1662.jpg,صورة لبعض البشر يجتمعون حول منضده وبعضهم يحمل سيفا,contentment,contentment,awe,broken by image
+st1_004317,Yoruba,Realism/mikhail-nesterov_old-painter-1884.jpg,Bàbá àgbà náà ń ya obìnrin tó wà ní ìhòhò èyí kò dára,sadness,sadness,anger,broken by image
+st1_004396,IsiNdebele,Romanticism/thomas-cole_sunny-morning-on-the-hudson-river-1827.jpg,Iintaba zemkobola ezimagega nomlambo,amusement,amusement,excitement,broken by image
+st1_004398,Setswana,Romanticism/paul-cezanne_rock-in-the-forest-of-fontainbleau-1868.jpg,Lefelo le le lebega le le kwa thabeng mme go bonagala matlapa a matona go bontsha fa lefelo le le matlapa.,contentment,contentment,awe,broken by image
+st1_004448,Swahili,Impressionism/pierre-auguste-renoir_the-agreement-1919.jpg,"picha ina rangi maridadi na maua yenye kupendeza macho ya dada  ni matulivu,maua iliyo kwa sikio lake inafanya uso wake kung'ara sana",contentment,contentment,excitement,broken by image
+st1_004848,English,Expressionism/david-alfaro-siqueiros_portrait-of-dramatist-margarita-urueta-1947.jpg,This looks like a painting of one of the many actresses from the beginning of movies and I am so interested by those women.,excitement,excitement,awe,broken by image
+st1_004859,Korean,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,우아한 여인의 모습이 매력적이고 편안해 보입니다,amusement,amusement,contentment,broken by image
+st1_004885,Igbo,Post_Impressionism/henri-de-toulouse-lautrec_portrait-of-berthe-bady-1897.jpg,"Na agbanyeghị na nwaanyị agbadawala na afọ ndụ, ọ ma nke ana-akọ ma abịa na ejiji",excitement,excitement,contentment,broken by image
+st1_005014,Emakhuwa,Early_Renaissance/carlo-crivelli_two-apostles-1475.jpg,Okissivela owona a nakhulo awosa avanelava ittu samulaponi,excitement,excitement,contentment,broken by image
+st1_005191,Kinyarwanda,Early_Renaissance/benozzo-gozzoli_the-dance-of-salome-detail-1462-1.jpg,abantu benshi barimo abagabo n'abagore bateraniye mucyumba imbere yameza ateretseho ibyo kunywa nibyo kurya,contentment,contentment,excitement,broken by image
+st1_005198,Malay,Abstract_Expressionism/paul-reed_16j-1963.jpg,Gabungan warna merah terang dan gelap yang membentuk satu kelopak bunga yang mekar.,excitement,excitement,awe,broken by image
+st1_005202,Setswana,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Mekwalokwalo e e tlhakatlhakaneng e bonala jaaka ya motho yo a lapisegileng.,awe,awe,disgust,broken by image
+st1_005296,Yoruba,Romanticism/paul-cezanne_rock-in-the-forest-of-fontainbleau-1868.jpg,Àwọn òkúta nínú igbó àti àwọn igi tí ewé orí wọn tí pọn,contentment,contentment,fear,broken by image
+st1_005305,Swahili,Expressionism/egon-schiele_portrait-of-an-old-man-johann-harms-1916.jpg,"Amevaa nguo chafu , mazingira aliyoko ni chafu , pia Hana afya nzuri na ana wingi wa mawazo",disgust,disgust,sadness,broken by image
+st1_005637,Swahili,Minimalism/mark-rothko_no-5-1964.jpg,"Rangi nyeusi sanasana inahusishwa na giza au hali mbaya, ni rahisi mtu kuhisi wasiwasi anaoitazama",fear,fear,contentment,broken by image
+st1_006020,Kyrgyz,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,"бул сүрөттө ак, кызыл, күрөң жана сары толкундуу сызыктар бар",amusement,amusement,disgust,broken by image
+st1_006141,Malay,Realism/viktor-vasnetsov_entertainment.jpg,orang tua tersenyum gembira membaca surat atau surat khabar,excitement,excitement,amusement,broken by image
+st1_006148,Vietnamese,Northern_Renaissance/pieter-bruegel-the-elder_christ-carrying-the-cross-1564.jpg,"Mọi người tập trung đông đúc, có vẻ họ đang cử hành nghi lễ gì đó.",contentment,contentment,excitement,broken by image
+st1_006168,IsiNdebele,Art_Nouveau_Modern/andrei-ryabushkin_illustration-for-the-coronation-album.jpg,Imibala ebomvu iyabafanela abantwaba ngathi majoni abeke ili elibukhali emphakathini.,contentment,contentment,excitement,broken by image
+st1_006171,Turkish,Expressionism/egon-schiele_portrait-of-an-old-man-johann-harms-1916.jpg,Adamın beyaz saçları ve kahverengi kıyafetiyle koyu arka plan arasında hoş bir karşıtlık var.,amusement,amusement,contentment,broken by image
+st1_006271,Hausa,Northern_Renaissance/pieter-bruegel-the-elder_christ-carrying-the-cross-1564.jpg,"Dandazo mutane sun taro waje ɗaya,  kamar ana wani taro ko wani biki.",contentment,contentment,excitement,broken by image
+st1_006538,IsiNdebele,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,Iintuthu ezithunya ngobunengi zona imvelo zibangele nabantu ukugula okumbi.,anger,anger,disgust,broken by image
+st1_006621,Kazakh,Impressionism/eugene-boudin_deauville-on-the-jetty-1889.jpg,"Бұлтты аспан астында,үлкен қайыққа аң-таң болып тұрған халық.Серуендеп жүрген адамдар",awe,awe,amusement,broken by image
+st1_006752,Tamil,Early_Renaissance/antonello-da-messina_portrait-of-a-man-1470.jpg,இருள் நிறைந்த பகுதியில் கருப்பு நிற தொப்பி மற்றும் ஆடை அணிந்த பெண் ஒருவள் இருக்கிறாள்,contentment,contentment,fear,broken by image
+st1_006896,Tamil,Color_Field_Painting/frank-stella_sabra-iii-1967.jpg,"இதில் சிவப்பு, நீலம், மஞ்சள், காக்கி, ஊதா, கருப்பு நிறங்களால் ஒரு அழகிய சக்கரம் போல் இருக்கிறது.",amusement,amusement,awe,broken by image
+st1_006930,Burmese,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,ပန်း ပန်ဆင်ထားသော သေးသေးသွယ်သွယ် မိန်းမလှလေး၏ လက်ထဲတွင် အစိမ်းရောင် သစ်ခတ်ငယ်လေးများနှင့် အောက်ဖက်ရှိ သစ်ပင်စိမ်း၊ ဝတ်ဆင်ထားသော အစိမ်းရောင်တို့ မှာ လိုက်ဖက် လှသည်။,contentment,contentment,excitement,broken by image
+st1_006937,Hausa,Pointillism/georges-seurat_farm-women-at-work-1883.jpg,"mutane sun fito shoka a gona, inasan ganin mutum yana aiki",excitement,excitement,contentment,broken by image
+st1_006994,IsiXhosa,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,Imibala le ihama ihambe idibane futhi akukho siqalo nasiphelo ibe nayo ingakhabani kwaphela,contentment,contentment,awe,broken by image
+st1_007061,Swahili,Impressionism/pierre-auguste-renoir_woman-s-head-5.jpg,"Macho yake meusi yanaumiza,mdomo wake nyekundu,inaonyesha ni mgonjwa",fear,fear,sadness,broken by image
+st1_007246,IsiZulu,Romanticism/thomas-cole_sunny-morning-on-the-hudson-river-1827.jpg,Sekube nesomiso izinyanga ezintathu okudale ukuthi izihlahla zishe zife notshani bushe.,sadness,sadness,awe,broken by image
+st1_007367,Korean,Baroque/jan-steen_schoolmaster-1665.jpg,선생님에게 혼나고 있는 듯한 분위기가 재미있다.,contentment,contentment,amusement,broken by image
+st1_007481,Arabic,Baroque/rembrandt_batavernas-trohetsed-1662.jpg,يجلس الملك على الطاوله الخاصه بالطعام والجميع يقوم بخدمته,contentment,contentment,excitement,broken by image
+st1_007527,Kinyarwanda,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,Iyi shusho iragaragaza umugore n'umugabo ubona basa nabaganiza umwana wabo  ukiri muto,excitement,excitement,amusement,broken by image
+st1_007596,Korean,Realism/aleksey-savrasov_steppe-day-1852.jpg,정막 한 길을 걷고 있는 말과 사람의 모습이 평화롭고 안정감을 느껴,amusement,amusement,contentment,broken by image
+st1_007770,Darija,Early_Renaissance/benozzo-gozzoli_the-dance-of-salome-detail-1462-1.jpg,مول الحمر بالشابو داير حفلة و عارض على الناس واحد جوج بنات لابسين كسوات حمرين بحال بحال,excitement,excitement,amusement,broken by image
+st1_007826,Igbo,Symbolism/mikhail-nesterov_st-paphnutius-of-borovsk.jpg,Nwoke onye ọkụ azụ nke a nọ n'ịme ọhịa ebe dara jụụ na-akụ azụ,contentment,contentment,fear,broken by image
+st1_007965,Turkish,Abstract_Expressionism/ad-reinhardt_yellow-painting-1949.jpg,"""Olgunlaşmış bolca mısırın kırılıp atıldığı bir depoyu andırıyor."" 46",contentment,contentment,disgust,broken by image
+st1_007986,Hindi,Abstract_Expressionism/ad-reinhardt_yellow-painting-1949.jpg,इस दीवार को पीले रंग से रंग आ गया है,contentment,contentment,awe,broken by image
+st1_008027,Kyrgyz,Early_Renaissance/carlo-crivelli_two-apostles-1475.jpg,"бул сүрөттө узун сакалчан эки карыя бар. алар ыйык кызмат кылуучуларга окшош, алардын бири чоң жыгач крест кармап турат. алар ачуулуу көрүнүшөт",disgust,disgust,fear,broken by image
+st1_008174,Swahili,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Mchoro inaonekana brashi yenye rangi ilitumiwa kuchora chora,contentment,contentment,awe,broken by image
+st1_008218,IsiZulu,Early_Renaissance/antonello-da-messina_portrait-of-a-man-1470.jpg,Indlela lomuntu ubuso bakhe bhakiwe ngayo kuyacika nje,disgust,disgust,sadness,broken by image
+st1_008228,IsiZulu,Impressionism/pierre-auguste-renoir_woman-s-head-5.jpg,Indoda ilinde umphathi wayo afike emsebenzini ukuze izohambisa amaphepha abewacelile umphathi.,excitement,excitement,contentment,broken by image
+st1_008276,Thai,Abstract_Expressionism/ad-reinhardt_yellow-painting-1949.jpg,สีสันสดใส,contentment,contentment,amusement,broken by image
+st1_008647,Kinyarwanda,Post_Impressionism/paul-cezanne_four-bathers-1880.jpg,ishusho igaragaramo bantu batandukanye bari ahantu mwishyamba bambaye ubusa,awe,awe,disgust,broken by image
+st1_009001,Yoruba,Post_Impressionism/periklis-vyzantios_landscape-delphi-1942.jpg,"Ilé náà dà wó lulẹ̀ sí inú omi, a rí òpó pupa àti òrùlé búlùú èyí tí ó fihàn pé ilé ni, omí okùn náà ní àwọ̀ búlùú bí aró",sadness,sadness,contentment,broken by image
+st1_009053,English,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,The men and their horses are on the lookout for the enemies as seen in the painting.,fear,fear,awe,broken by image
+st1_009180,Hindi,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,पेंटिंग में काले लाल हरे रंग की आकृतियां दिख रही हैं,contentment,contentment,disgust,broken by image
+st1_009208,Emakhuwa,Color_Field_Painting/morris-louis_beta-lambda-1961.jpg,Okissivela woona icori iyo si ointarinwe e PGA epaphelo eyo,contentment,contentment,excitement,broken by image
+st1_009352,Vietnamese,Early_Renaissance/antonello-da-messina_portrait-of-a-man-1470.jpg,"Gương mặt hóm hỉnh vui tươi, đôi mắt to tròn đầy nghịch ngợm.",excitement,excitement,contentment,broken by image
+st1_009600,IsiXhosa,Baroque/rembrandt_batavernas-trohetsed-1662.jpg,Umbala olubhelu usetyenziswe wakhanya kakhulu kuneminye imibala kwaye ufana nesibane,contentment,contentment,excitement,broken by image
+st1_009633,Turkish,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,"""Siyah arkaplan üzerine çizilmiş modern desenler son zamanlardaki popüler tablolara benziyor."" 41",contentment,contentment,excitement,broken by image
+st1_009666,Hindi,Realism/ivan-shishkin_gathering-storm-1884.jpg,ऐसा लगता है बारिश होने वाली है सभी तरफ काले बादल छाए हुए हैं,awe,awe,contentment,broken by image
+st1_009720,Arabic,Realism/camille-corot_saint-andre-en-morvan-1842.jpg,أشخاص وبجوارهم حيوان يقفون في طريق بين الأراضي العشبيه وأشجار وسماء بها سحب وبيوت,awe,awe,contentment,broken by image
+st1_009925,Korean,Impressionism/willard-metcalf_landscape.jpg,가시덩쿨이 뒤엉킨 담장과 높이 올라온 수풀들은 정돈되지 않는 자연의 모습을 여과없이 드러낸다.,disgust,disgust,fear,broken by image
+st1_009964,Swahili,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,"Ni wapenzi wawili na shahidi , bwana anasomea bibi kitabu Cha mapenzi huku bibi akisikiliza Kwa maakini na aki tabasamu.",contentment,contentment,excitement,broken by image
+st1_010091,Yoruba,Baroque/rembrandt_batavernas-trohetsed-1662.jpg,Àwọn ènìyàn náà fi idà kan ara wọn bí ẹni wá nínú ẹ̀gbẹ́ awo,sadness,sadness,anger,broken by image
+st1_010119,Uzbek,Color_Field_Painting/morris-louis_beta-lambda-1961.jpg,Oppoq suratda chekkasida pardalar ochilib qandaydir teatir boshlanayotganiga oʻxshaydi,contentment,contentment,awe,broken by image
+st1_010468,Kinyarwanda,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,"Igishushanyo kiganjemo amabara y'umukara, umutuku n'icyatsi kibisi, umutuku uri hasi ugaragara nk'umugezi.",contentment,contentment,disgust,broken by image
+st1_010493,Swahili,Northern_Renaissance/pieter-bruegel-the-elder_christ-carrying-the-cross-1564.jpg,mchoro huu unanikumbusha simulizi la waisraeli wakisafiri kwenda misri.,contentment,contentment,excitement,broken by image
+st1_010529,Swahili,Art_Nouveau_Modern/anna-ostroumova-lebedeva_bridge-with-griffins-1922.jpg,"nyumba hizi gorofa,zenye rangi nyekundu,zinafunua umaridadi wa rangi",excitement,excitement,contentment,broken by image
+st1_010608,IsiZulu,Symbolism/mikhail-nesterov_st-paphnutius-of-borovsk.jpg,Indoda ihlezi ngasemufuleni ngoba ifake induku yayo emanzini ngoba idoba izinhlamvu.,amusement,amusement,fear,broken by image
+st1_010650,Igbo,Impressionism/pierre-auguste-renoir_woman-s-head-5.jpg,Nwoke a dosara ọnụ ya ka onye na-achọ onye ọ ga esusu ọnụ,amusement,amusement,sadness,broken by image
+st1_010749,IsiZulu,Realism/edouard-manet_the-head-of-christ.jpg,"indoda esesithombeni inomqhele wameva ekhanda,igazi eliconsa esiphongweni libukeka lidabukile lifana noJesu kimi futhi liyangicasula",anger,anger,sadness,broken by image
+st1_010781,Kinyarwanda,Early_Renaissance/antonello-da-messina_portrait-of-a-man-1470.jpg,Umugabo w'umwera wambaye ikanzu n'ingofero yirabura mu musatsi we wera agaragaza kunezerwa ku maso he,amusement,amusement,sadness,broken by image
+st1_010882,IsiZulu,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Kulo mdwebo kuvela amahliphi hliphi amaningi anga nalo ngisho negama elilodwa,awe,awe,disgust,broken by image
+st1_011076,Indonesian,Post_Impressionism/raoul-dufy_the-river.jpg,Bentuk pohon dan bukit di dalam gambar tampak menggemaskan. Tepinya bulat seperti awan.,excitement,excitement,contentment,broken by image
+st1_011231,Korean,Color_Field_Painting/charles-hinman_untitled-1972.jpg,강렬한 색채가 주는 흥미로움도 모형의 모습이 안정적이고 구도가 마음에 ㄷ,contentment,contentment,excitement,broken by image
+st1_011239,Uzbek,Expressionism/david-alfaro-siqueiros_portrait-of-dramatist-margarita-urueta-1947.jpg,Nimanidir aniqlashtirishga urinayotgan sel termulib turgan ayol judayam chiroyli ayniqsa uning soch turmagi hatto egnidagi libosi ham oʻziga yarashib turibdi,contentment,contentment,awe,broken by image
+st1_011353,Indonesian,Symbolism/mikhail-nesterov_st-paphnutius-of-borovsk.jpg,Orang tersebut sangat berani memancing sendirian di tengah danau yang gelap.,awe,awe,fear,broken by image
+st1_011383,Arabic,Romanticism/thomas-cole_sunny-morning-on-the-hudson-river-1827.jpg,المساء صافيه والبركان هاديء جدا والطبيعة خلابه,contentment,contentment,awe,broken by image
+st1_011560,Darija,Impressionism/egon-schiele_melon-1905.jpg,قرعة خامجة حدا قرعا مزيانة واخا كاتبان قديمة، تاوحدا فيهم ماخاسها اتكال,disgust,disgust,contentment,broken by image
+st1_011616,Hausa,Romanticism/paul-cezanne_rock-in-the-forest-of-fontainbleau-1868.jpg,Launin ruwan lemo na ganyen bishiyar ya haska launi mai duhu daga babban dutsen gurin.,contentment,contentment,awe,broken by image
+st1_011735,Swahili,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,"Macho yake yanaangalia mahali pamoja,uso ana tabasamu,maua ya waridi kwa nywele inapendeza",contentment,contentment,excitement,broken by image
+st1_011753,Yoruba,Impressionism/arkhip-kuindzhi_red-sunset-2.jpg,Orun àṣàálé yọ lójú ọrùn pẹ̀lú omi òkun àti ìlú to wa lẹgbẹ rẹ,excitement,excitement,contentment,broken by image
+st1_012056,Korean,Minimalism/imi-knoebel_weiss-und-schwarz-4-2009.jpg,흰 색깔 검정에 조화가  매우 심플하고 산뜻하게 느껴집니다,amusement,amusement,contentment,broken by image
+st1_012222,Hausa,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,Gine-ginen gurin sun yi a cunkushe babu sarari.,anger,anger,sadness,broken by image
+st1_012240,Igbo,Baroque/jan-steen_schoolmaster-1665.jpg,Nwoke a ji ngaji ọ ji n'aka na-apịa nwa a maka akwụkwọ ọ dọwara tụsa n'ala.,sadness,sadness,contentment,broken by image
+st1_012306,Indonesian,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,Wanita tersebut memiliki aura yang lembut dan elegan. Dia tampak seperti sesosok peri.,awe,awe,contentment,broken by image
+st1_012332,Darija,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,هاد الطابلو داير بحال شي فيلم محروق ديال شي تصويرا,awe,awe,anger,broken by image
+st1_012340,Malay,Impressionism/willard-metcalf_landscape.jpg,Nampak seperti kawasan berumput ini tidak terjaga meskipun terdapat kawasan perumahan di sebelah sana,awe,awe,fear,broken by image
+st1_012382,Hausa,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,anyi jagwalgwalo da bakin tawada babu wata ma'ana da ya bayar.,sadness,sadness,disgust,broken by image
+st1_012421,Swahili,Pointillism/georges-seurat_farm-women-at-work-1883.jpg,"Wanapalilia kwa mikono,wameinama sana hivi kwamba huenda wataumia mgongo.",fear,fear,sadness,broken by image
+st1_012422,Uzbek,Abstract_Expressionism/paul-reed_16j-1963.jpg,Bu qizil ranglar gulni yana sevgini va har qanday sogʻinch hissi qoʻzgʻatadigan hislarni uygʻotayotgandek,excitement,excitement,awe,broken by image
+st1_012549,Burmese,Early_Renaissance/carlo-crivelli_two-apostles-1475.jpg,နှစ်ခြမ်းခွဲထားပြီး တစ်ဖက်တွင် လက်ဝါးကပ်တိုင် ကိုင်ဆောင်ထားသော အဘိုးအိုနှင့် တစ်ဖက်တွင် စာအုပ်ကိုင် ဆောင်ထားသော အဘိုးအို တို့ ဖြစ်သည်။,excitement,excitement,awe,broken by image
+st1_012573,Arabic,Color_Field_Painting/charles-hinman_untitled-1972.jpg,اللون الرصاصي يوحي بانها قطعه من الحديد تستخدم في اسناد شئ,contentment,contentment,awe,broken by image
+st1_012633,Darija,Impressionism/pierre-auguste-renoir_the-agreement-1919.jpg,مرا جالسا دايرا يديها علا راسها و لاخرا جالسا ليها حدا رجليها,contentment,contentment,excitement,broken by image
+st1_012711,Yoruba,Post_Impressionism/paul-cezanne_four-bathers-1880.jpg,Àwọn ènìyàn mẹ́rin ọkùnrin àti obìnrin tí wọn wà ní ìhòòhò nínú ọgbà àjàrà,amusement,amusement,anger,broken by image
+st1_012928,Setswana,Baroque/jan-steen_schoolmaster-1665.jpg,"Morutabana o betsa ngwana, e bile ngwana o a lela.",sadness,sadness,contentment,broken by image
+st1_012945,Hindi,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,एक युवक किताब पढ़कर सुना रहा है और एक सुंदर युवक और युवती उसे बड़े ध्यान से सुन रहे हैं।,contentment,contentment,amusement,broken by image
+st1_012998,Arabic,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,المحاربون يرتدون بدلة حديدية كاملة و معهم رماح طويلة و يستعدون للمعركة,excitement,excitement,awe,broken by image
+st1_013308,Igbo,Impressionism/claude-monet_general-view-of-rouen-from-st-catherines-bank.jpg,"Igwe di ịrụ mma, ụcha ntụ ntụ na-egosi na akụmmiri na-ada",excitement,excitement,awe,broken by image
+st1_013425,Setswana,Realism/camille-corot_saint-andre-en-morvan-1842.jpg,Monnamogolo yo a tshotseng thobane o lebega a tshwere kgang e e monate le mme yo a leng ga gaufi le ena.,excitement,excitement,contentment,broken by image
+st1_013441,Hindi,Impressionism/antoine-blanchard_eglise-de-saint-germain-des-pres.jpg,बारिश के मौसम में शहर की सड़क जहां लोगों की चहल-पहल है और कई इमारतें हैं जिनमें एक बहुत सुंदर इमारत भी है।,contentment,contentment,amusement,broken by image
+st1_013460,Igbo,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,Mma agha nwoke a buru ibu dịka oke osisi,amusement,amusement,awe,broken by image
+st1_013499,Hausa,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,zanan akai da painti na layi lankwasassu da yawa,awe,awe,disgust,broken by image
+st1_013511,Setswana,Color_Field_Painting/charles-hinman_untitled-1972.jpg,"Bohibidu jo, bo bonala jaaka madi a fetsa go tswa mo nameng.",fear,fear,awe,broken by image
+st1_013603,English,Romanticism/gustave-dore_gargantua-and-pantagruel-1.jpg,The knight is clearly holding a spear too long for him to hold onto.,amusement,amusement,fear,broken by image
+st1_013629,Urdu,Rococo/giovanni-battista-tiepolo_last-communion-of-st-lucy-1748.jpg,بڑے اور امیر آدمی کے سامنے لڑکی رقص کر رہی ہے,amusement,amusement,excitement,broken by image
+st1_013769,Darija,Impressionism/pierre-auguste-renoir_young-woman-in-a-straw-hat-1901.jpg,الطربوش و الورد للي فوق منو جا مع اللون لخضر للي اللور,awe,awe,contentment,broken by image
+st1_013876,Hindi,Post_Impressionism/vincent-van-gogh_wheat-field-with-cypresses.jpg,ऐसे लड़के में बहुत सारे घास निकले हुए हैं,amusement,amusement,awe,broken by image
+st1_013955,Chinese,Realism/camille-corot_saint-andre-en-morvan-1842.jpg,大树与周围地面相比非常突兀，使整张图非常不协调,disgust,disgust,contentment,broken by image
+st1_014006,Swahili,Early_Renaissance/carlo-crivelli_two-apostles-1475.jpg,mwanamume anayeangalia juu uso wake unaonyesha ameshtuka kuona jambo fulani.Ya pili uso wake ana tabasamu na mtulivu,contentment,contentment,anger,broken by image
+st1_014071,Hausa,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,Matar tana da kyau gashi tana cikin shiga mai kyau,amusement,amusement,excitement,broken by image
+st1_014142,Uzbek,Color_Field_Painting/morris-louis_beta-lambda-1961.jpg,"Atlas matosidan tikilgan ko’ylakning ikki yoqasiga ham, daryoning ikki qirg’og’iga ham o’xshaydi.",contentment,contentment,awe,broken by image
+st1_014150,IsiZulu,Post_Impressionism/paul-cezanne_four-bathers-1880.jpg,Baqoqene baza kohlala emahlathini ngoba bonke abagqokile izingubo,awe,awe,disgust,broken by image
+st1_014259,Tamil,Impressionism/pierre-auguste-renoir_reading-the-part-1876.jpg,ஓர் தாயும் தந்தையும் தனது மகளுடன் நாற்காலியில் அமர்ந்து புத்தகம் படித்துக் கொண்டு இருக்கிறார்கள்,contentment,contentment,amusement,broken by image
+st1_014420,Kyrgyz,Minimalism/imi-knoebel_weiss-und-schwarz-4-2009.jpg,"бул форма кызыктуу көрүнөт, ал көптөгөн квадраттардан турат, мага жакты",contentment,contentment,amusement,broken by image
+st1_014787,Yoruba,Abstract_Expressionism/hans-hofmann_nocturnal-splendor-1963.jpg,"Bí wọn ṣe lo àwọn àwọ̀ náà kò dára rárá,àwọ̀ dúdú náà dàbí ẹṣin nígbà tí pupa ibẹ dàbí èékán ẹ̀jẹ̀",sadness,sadness,disgust,broken by image
+st1_014954,Tagalog,Rococo/giovanni-battista-tiepolo_last-communion-of-st-lucy-1748.jpg,"Maraming mga tao, sa itaas ay mukhang dalawang anghel.",contentment,contentment,excitement,broken by image
+st1_014980,Chinese,Rococo/dmitry-levitzky_portrait-of-countess-n-f-vorontsova.jpg,一位妇人梳着整洁的头发非常温柔的看着前方，非常的端庄，让人感叹女人的涵养极其的高,awe,awe,contentment,broken by image
+st1_015005,Uzbek,Early_Renaissance/giovanni-bellini_madonna-with-child-1455.jpg,Bu ayol oʻz farzandini mehr bilan yurishga oʻrgatmoqda,excitement,excitement,contentment,broken by image
+st1_015067,Urdu,Early_Renaissance/sandro-botticelli_madonna-with-two-angels(1).jpg,بچے ماں کے گرد جمع ہیں، ماں سے تقاضہ کر رہے ہیں,amusement,amusement,contentment,broken by image
+st1_015069,Yoruba,Abstract_Expressionism/jack-tworkov_untitled-1955.jpg,Dandan ni wípé bí ọmọdé bá máa kọ́kọ́ kọ ìwé jákajàka ló máa kọ́kọ́ kọ,contentment,contentment,anger,broken by image
+st1_015111,Arabic,Art_Nouveau_Modern/ivan-bilibin_illustration-for-the-russian-fairy-story-white-duck-1902(1).jpg,سيدة تلاعب بطة صغيرة  وهى تسبح فى بحيرة صغيره وسط حديقه,contentment,contentment,amusement,broken by image
+st1_015449,Burmese,Abstract_Expressionism/paul-reed_16j-1963.jpg,အနီရောင်တို့က သွေးရောင်ကို ဖော်ဆောင်နေပြီး ငှက်များ ဝိုင်း လဲ နေဟန် ရှီသည်။,fear,fear,disgust,broken by image
+st1_015453,Hausa,Art_Nouveau_Modern/raphael-kirchner_girls-with-good-luck-charms-5.jpg,mace taci kwalliya tasaka flower akanta me kyau da wasu flowers din hannunta,awe,awe,excitement,broken by image
+st1_015595,Tamil,Art_Nouveau_Modern/andrei-ryabushkin_illustration-for-the-coronation-album.jpg,ஓர் மிக பெரிய தேவாலயதில் நடைபெறும் நிகழ்ச்சியை மக்கள் பார்த்துக் கொண்டு இருக்கிறார்கள்,amusement,amusement,excitement,broken by image
+st1_015640,Tamil,Northern_Renaissance/pieter-bruegel-the-elder_christ-carrying-the-cross-1564.jpg,மலைக்கு நடுவில் நிறைய மக்கள் இருக்கின்றனர் அதில் வீரர்கள் குதிரைகளுடன் இருக்கின்றனர்.,amusement,amusement,excitement,broken by image
+st1_015641,Hausa,Abstract_Expressionism/brice-marden_beyond-eagles-mere-2.jpg,Yayi kama da zare masu launi na ban sha'awa da ɗaukan ido.,excitement,excitement,contentment,broken by image
+st1_015742,Chinese,Minimalism/martin-barre_66-7-a-1966.jpg,单独的一根黑色的线条给人留下无限的遐想,contentment,contentment,awe,broken by image

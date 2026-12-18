@@ -1,0 +1,405 @@
+% SemEval-2027 Task 12 system description paper. Text in \todo{} must be filled in or confirmed by the authors.
+\documentclass[11pt]{article}
+\usepackage{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fontawesome5}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+
+\title{One Image Model for Cross-Cultural Emotion\\ in 28 Languages at SemEval-2027 Task 12}
+
+\author{Samuel Oyeneye \\
+  African Institute for Mathematical Sciences (AIMS), South Africa \\
+  \texttt{soyeneye@aims.ac.za}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Do people who speak different languages feel the same way about a painting? ArtEmotion-28 asks systems to predict their emotional responses, and its official baseline shows that adding the painting to a caption can make predictions worse. This paper presents a system for all three subtasks built around one image model: a linear classifier on frozen vision features whose weights vary by language. Its output is added to three text classifiers for emotion prediction (ST1), corrected with other languages' responses for sentiment divergence (ST2), and used alone for image-only prediction (ST3). On the development set the system beats the official baseline in every subtask: 0.599 against 0.535 macro-F1 in ST1, 0.693 against 0.795 bits of log loss in ST2, and 0.478 against 0.449 cultural contrast in ST3, where the difference is not significant. In ST1 the painting helps all four text ensembles tested, significantly so for three. For the strongest, the gain is only 0.006 and half of it comes from a single caption, a warning against over-reading small multimodal gains.
+
+\smallskip\noindent\faGithub\ \href{https://github.com/neyedhayo/krigy_artemotion28}{\texttt{neyedhayo/krigy\_artemotion28}}
+\end{abstract}
+
+\section{Introduction}
+
+People from different cultures can look at the same painting and feel different things. ArtEmotion-28 \citep{artemotion28-task} turns this into three prediction problems over 28 languages, most of them African or Asian. ST1 predicts the emotion behind a caption, given the painting. ST2 predicts how positively speakers of one language respond to a painting, given the responses of others. ST3 predicts the same from the painting alone.
+
+The organisers pose an open challenge: \emph{make the image help}. Their fine-tuned multimodal baseline scores below its own text-only version in ST1 (0.535 against 0.550 macro-F1). Captions often state the emotion, so a jointly trained model may have little reason to learn from the painting.
+
+The strategy here is to keep the modalities apart. A single image model learns how annotators of each language responded to the training paintings, and its evidence is added only at prediction time. The same model is the whole ST3 system and the starting point for ST2, where it is corrected with the revealed responses of other languages by \emph{kriging}, a standard way to predict a value from correlated ones \citep{cressie-1990-kriging}. Apart from fine-tuning two text encoders, everything is a linear or closed-form model on frozen features.
+
+The main findings on the development set are:
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\item The system beats the official baselines in all three subtasks, significantly so in ST1 and ST2.
+\item In ST1 the painting improves all four text ensembles tested, but not significantly for the strongest one.
+\item In ST2 the painting and the other languages carry complementary information: removing either is significantly worse.
+\end{itemize}
+
+The official evaluation phase takes place in January 2027, so all results here are on the development set.
+
+\input{pipeline}
+
+\section{Background}
+
+\paragraph{Data.} ArtEmotion-28 is built on ArtELingo-28 \citep{mohamed-etal-2024-culture}, which extends ArtEmis \citep{achlioptas-etal-2021-artemis} and ArtELingo \citep{mohamed-etal-2022-artelingo} to 28 languages.\footnote{Arabic, Burmese, Chinese, Darija, Emakhuwa, English, Hausa, Hindi, Igbo, Indonesian, IsiNdebele, IsiXhosa, IsiZulu, Kazakh, Kinyarwanda, Korean, Kyrgyz, Malay, Setswana, Swahili, Tagalog, Tamil, Thai, Turkish, Urdu, Uzbek, Vietnamese and Yoruba.} Annotators chose an emotion for a WikiArt painting and explained it in a caption. The system uses the 160,504 annotations with one of eight emotions: 152,447 on 1,572 training paintings and 8,057 on 86 development paintings. No painting is in both splits. Contentment makes up 32.6\% of labels and anger 2.2\% (Appendix~\ref{app:data}).
+
+\paragraph{Subtasks.} \textbf{ST1} takes a caption and painting, and predicts one of eight emotions. It is scored by macro-F1 within each language, averaged over languages. Teams submit a text-only and a multimodal run. Each test caption also appears as a \emph{decoy} with the wrong painting, and the multimodal run must be right more often with the correct painting (one-sided McNemar test, \citealp{mcnemar-1947-note}). \textbf{ST2} and \textbf{ST3} predict the share $q$ of a language's annotators who feel a positive emotion (amusement, awe, contentment or excitement), following \citet{russell-1980-circumplex}. ST2 reveals the shares of some other languages and is scored by log loss in bits. ST3 gives only the painting and is scored by \emph{cultural contrast}: the correlation between predicted and observed shares across languages, averaged over paintings.
+
+\paragraph{Related work.} Multimodal models often ignore one modality. \citet{hessel-lee-2020-multimodal} show that many apparent cross-modal gains can be matched by additive combinations of unimodal models, and \citet{frank-etal-2021-vision} find that vision-and-language models use the two modalities unevenly. This system takes the additive route on purpose: it makes the contribution of the image explicit and easy to test.
+
+\section{System Overview}
+
+Figure~\ref{fig:pipeline} shows the whole system.
+
+\subsection{A shared image model}
+\label{sec:image}
+
+Each painting $v$ is encoded once by a frozen vision encoder into a unit-length vector $x_v$. For language $l$ and class $y$ the model is
+\begin{equation}
+p(y \mid v, l) \propto \exp\big( (w_y + u_{l,y})^\top x_v + b_{l,y} \big),
+\end{equation}
+where $w$ is shared by all languages and $u_l$ lets the same visual feature push languages in different directions. The weights are fitted to annotator counts by maximum likelihood with separate L2 penalties on $w$ and $u$. One model is trained per encoder, and their probabilities are averaged over CLIP ViT-B/32 and ViT-L/14 \citep{radford-etal-2021-clip} and SigLIP~2 Base \citep{tschannen-etal-2025-siglip2}. ST1 uses the eight emotions as classes; ST2 and ST3 use positive against negative.
+
+\subsection{ST1: text ensemble plus image evidence}
+
+Three text classifiers with complementary strengths are combined:
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\item \textbf{XLM-R} \citep{conneau-etal-2020-unsupervised}, fine-tuned with the official baseline code.
+\item \textbf{AfroXLMR} \citep{alabi-etal-2022-adapting}, XLM-R adapted to African languages, fine-tuned for three epochs with the language name prepended to the caption and a class-weighted loss.
+\item \textbf{TF-IDF} over character 2--4-grams with one linear SVM per emotion. It needs no pretraining, which is useful for languages that pretrained models cover poorly.
+\end{itemize}
+Let $t$ be the log-softmax of the scaled SVM margins and $\pi_l$ the emotion distribution of language $l$ in training. The text score is
+\begin{equation}
+\begin{split}
+s_{\text{text}}(y) ={}& \log p_{\text{XLM-R}}(y) + a\, t(y) \\
+ &+ b \log p_{\text{Afro}}(y) - \tau \log \pi_l(y).
+\end{split}
+\end{equation}
+The last term is a logit adjustment \citep{menon-etal-2021-logit} that favours rare emotions, as macro-F1 does. The multimodal score adds only what the painting says \emph{beyond} the language's prior:
+\begin{equation}
+s_{\text{mm}}(y) = s_{\text{text}}(y) + \alpha \log \frac{p(y \mid v, l)}{\pi_l(y)}.
+\end{equation}
+Both runs share every text parameter, so their difference is due to the image term alone. The text-only run never sees the painting and is therefore identical on a caption and its decoy.
+
+\subsection{ST2: kriging over languages}
+
+Kriging comes from geostatistics, where the value at an unmeasured place is estimated from measurements at other places, giving more weight to places that usually vary together with it \citep{cressie-1990-kriging}. Here, languages take the role of places and the image model supplies the starting estimate.
+
+For painting $v$, let $m_l$ be the image model's positive share for language $l$ and $r_l$ the observed share for each revealed language $l \in R$. Languages deviate from $m$ together: if Igbo speakers like a painting more than expected, IsiZulu speakers tend to as well. The $28{\times}28$ covariance $\Sigma$ of these deviations is estimated on the training paintings from out-of-fold image predictions. Binomial sampling noise is subtracted from the diagonal, and the estimate is shrunk towards a common covariance, more strongly the fewer paintings two languages share, and projected to a positive semi-definite matrix. The prediction for target language $t$ is the Gaussian conditional mean
+\begin{equation}
+\hat{q}_t = m_t + \Sigma_{tR}\,(\Sigma_{RR} + D)^{-1}(r_R - m_R),
+\end{equation}
+where $D$ is diagonal with the sampling variance $m_l(1-m_l)/5$ of five annotators. The noise term stops one unanimous group of five from dominating. All revealed languages are used together. Finally, $\hat{q}_t$ is clipped to $[0.02, 0.98]$.
+
+In Figure~\ref{fig:pipeline}, Tagalog and Vietnamese annotators were less positive (0.2 and 0.4) than the image model expected (0.50 and 0.60). Taking all five revealed languages together, kriging lowers the estimate for Korean from 0.26 to 0.22, closer to the observed 0.00.
+
+\subsection{ST3: the image model alone}
+
+ST3 uses the binary image model of Section~\ref{sec:image} directly. The official baseline is the same kind of model with CLIP ViT-B/32 and only (painting, language) pairs with five or more annotators. This system instead trains on all annotations and averages three encoders.
+
+\section{Experimental Setup}
+
+All models are trained on the training split only, and all scores are development scores from the official scorers. The ST1 fusion weights are cross-fitted: the 86 development paintings are split into two halves, and weights chosen on one half are used to predict the other, keeping each caption and its decoy together. Text weights are chosen first on text-only F1; $\alpha$ is then chosen with the text weights frozen. I fixed the full three-classifier ensemble as the final system before seeing these scores. ST3 design choices were made by five-fold cross-validation over training paintings.
+
+Two sources of optimism remain. The XLM-R checkpoint was selected on the development set, as in the official baseline, and the remaining constants (Appendix~\ref{app:hyper}) were set by hand in pilot runs scored on it.
+
+Significance is tested with a paired bootstrap over the 86 paintings (2,000 samples), because captions of the same painting are not independent. I report 95\% intervals and one-sided $p$-values, and call a difference significant when its interval excludes zero. XLM-R was fine-tuned on an A100. Everything else ran on one Tesla T4, where fine-tuning AfroXLMR took about 40 minutes.
+
+\section{Results}
+
+Table~\ref{tab:main} compares the final systems with the official baselines.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lccl@{}}
+\toprule
+& Official & Ours & Difference [95\% CI] \\
+\midrule
+ST1 text-only $\uparrow$ & 0.549 & 0.593 & $+$0.044 [0.032, 0.058] \\
+ST1 multimodal $\uparrow$ & 0.535 & \textbf{0.599} & $+$0.064 [0.049, 0.078] \\
+ST2 log loss $\downarrow$ & 0.795 & \textbf{0.693} & $-$0.102 [$-$0.125, $-$0.083] \\
+ST3 contrast $\uparrow$ & 0.449 & \textbf{0.478} & $+$0.029 [$-$0.004, 0.063] \\
+\bottomrule
+\end{tabular}
+\caption{Development results against the official baselines, with paired bootstrap intervals over paintings. ``Ours'' is the system in this paper.}
+\label{tab:main}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_st1_systems_alpha.pdf}
+\caption{ST1 on the development set. (a) Text-only and multimodal macro-F1 for the official baseline, the earlier LoRA system (``B3'', Appendix~\ref{app:earlier}) and the four ensembles. (b) The final system as the image weight $\alpha$ grows, with the correct and with the decoy painting; text weights are cross-fitted and the dashed line is text-only.}
+\label{fig:st1}
+\end{figure*}
+
+\subsection{ST1: does the painting help?}
+\label{sec:st1results}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{1.8pt}
+\begin{tabular}{@{}lcccl@{}}
+\toprule
+Text classifiers & Text & MM & Decoy & Gain [95\% CI] \\
+\midrule
+XLM-R & 0.557 & 0.568 & 0.547 & $+$0.011 [0.001, 0.020] \\
+\ + TF-IDF & 0.583 & 0.593 & 0.574 & $+$0.010 [0.001, 0.017] \\
+\ + AfroXLMR & 0.568 & 0.588 & 0.559 & $+$0.020 [0.005, 0.029] \\
+\ + both (final) & \textbf{0.593} & \textbf{0.599} & 0.580 & $+$0.006 [$-$0.003, 0.013] \\
+\bottomrule
+\end{tabular}
+\caption{ST1 ablation. MM: multimodal run. Decoy: multimodal run given the wrong painting. All four pass the official image check ($p \leq 0.004$).}
+\label{tab:st1}
+\end{table}
+
+\paragraph{Text ensemble.} Table~\ref{tab:st1} shows that each text classifier adds something, although TF-IDF (0.527) and AfroXLMR (0.545) are weaker on their own than XLM-R (0.550 before prior adjustment). The final multimodal run beats the official one in 26 of 28 languages (Figure~\ref{fig:langs}). The largest improvements are in African languages: IsiNdebele, Emakhuwa, Igbo, IsiXhosa and Yoruba.
+
+\paragraph{Image gain.} Adding the painting improves every ensemble, and the gain is significant for three of the four. Replacing the painting with a decoy costs 0.019--0.029 F1 and drops every ensemble below its text-only score. The model therefore does read the painting it is given. Figure~\ref{fig:st1}b shows the same for the final system: with the right painting, every image weight tried stays above text-only, while with the wrong one the score stays below it and falls as the weight grows.
+
+\paragraph{How solid is the gain?} For the final system the gain is only $+$0.006 and not significant ($p = 0.09$). It helps in 15 of 28 languages, correcting 191 captions and breaking 161. It is also concentrated: Igbo alone gains 0.112, and without Igbo the average gain is $+$0.002. Most of the Igbo gain comes from \emph{anger}, which has two development captions. Getting one of them right raises that class from 0 to 0.67 F1, and this single caption accounts for 0.003 of the 0.006 overall gain. In contrast, the gains of the three smaller ensembles remain significant without Igbo.
+
+I also repeated the cross-fitting with 30 random halvings of the development paintings, refitting the image model on CPU. The final system's gain averaged $+$0.009 and was positive in 28 of the 30. The painting therefore probably helps the final system a little, but 86 paintings are too few to show it. This calls for caution in claiming multimodal gains of this size from a single split.
+
+\paragraph{Errors.} Contentment absorbs most mistakes: 17\% of awe, 21\% of excitement and 17\% of amusement captions are labelled contentment (Figure~\ref{fig:emotions}). Anger is hardest, with 50\% recall, and is most often confused with fear, sadness and disgust. Adding the painting helps most for sadness and awe. Table~\ref{tab:examples} shows typical cases. In these, the painting helps when the caption is neutral in tone, and hurts when the viewer's reaction goes against the mood of the scene.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{0.56\columnwidth}p{0.36\columnwidth}@{}}
+\toprule
+Caption & Gold / text / multimodal \\
+\midrule
+``A samurai dressed in his regalia, contemplates his life as a brave warrior.'' & awe / contentment / \textbf{awe} \\
+\addlinespace
+``The sight of many smoke stacks on the buildings remind me of the smog of the industrial revolution.'' & sadness / contentment / \textbf{sadness} \\
+\addlinespace
+``The knight is clearly holding a spear too long for him to hold onto.'' & amusement / \textbf{amusement} / fear \\
+\bottomrule
+\end{tabular}
+\caption{English development captions fixed (first two) or broken (last) by adding the painting. Correct predictions in bold.}
+\label{tab:examples}
+\end{table}
+
+\subsection{ST2: other cultures and the painting}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+System & Log loss $\downarrow$ & JSD $\downarrow$ & Shift $r$ $\uparrow$ \\
+\midrule
+Copy the source & 1.053 & 0.103 & 0.000 \\
+Target-language prior & 0.881 & 0.106 & 0.556 \\
+Official blend & 0.795 & 0.079 & 0.556 \\
+Organisers' best & 0.715 & 0.053 & 0.731 \\
+\midrule
+Image model only & 0.754 & 0.064 & 0.700 \\
+Kriging, no image & 0.732 & 0.060 & 0.717 \\
+Kriging + image (final) & \textbf{0.693} & \textbf{0.049} & \textbf{0.764} \\
+\bottomrule
+\end{tabular}
+\caption{ST2 results. ``Organisers' best'' is the strongest system in the task repository (multi-source regression with CLIP features). ``No image'' replaces the image model with the language prior.}
+\label{tab:st2}
+\end{table}
+
+Table~\ref{tab:st2} shows that kriging works even without the painting, and that the two sources of information are complementary. Dropping the revealed languages costs 0.061 bits [0.020, 0.097] and dropping the image costs 0.039 [0.018, 0.065]. The final system also beats the organisers' strongest published system by 0.021 bits [0.007, 0.037], and improves on the official blend for all 21 scored target languages (Figure~\ref{fig:st2langs}).
+
+The estimated covariance is informative in itself (Figure~\ref{fig:corr}). All pairs of languages deviate in the same direction, so a painting that surprises one culture tends to surprise others. The highest correlations are between Indonesian and Vietnamese (0.97), Igbo and IsiZulu (0.95), and IsiZulu and Swahili (0.94). Kyrgyz is the least related to the rest. These are shrunken estimates and may reflect how annotation was organised as well as culture.
+
+\subsection{ST3: the painting alone}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+System & CV & Dev & Log loss $\downarrow$ \\
+\midrule
+Target-language prior & 0.336 & 0.364 & 0.868 \\
+CLIP-B/32, official setup & 0.441 & 0.451 & 0.750 \\
+CLIP-B/32, all annotations & 0.449 & 0.458 & 0.751 \\
+CLIP-L/14, all annotations & 0.451 & 0.450 & 0.754 \\
+SigLIP 2, all annotations & 0.452 & \textbf{0.485} & 0.750 \\
+Average of three (final) & \textbf{0.462} & 0.478 & \textbf{0.733} \\
+\bottomrule
+\end{tabular}
+\caption{ST3 cultural contrast in five-fold cross-validation on training paintings (CV) and on the development set. ``Official setup'' is a reimplementation of the baseline.}
+\label{tab:st3}
+\end{table}
+
+Using all annotations and averaging encoders each raise cross-validated contrast (Table~\ref{tab:st3}). SigLIP~2 alone scores higher on the development set, but the average was best in cross-validation. The improvement over the official baseline is not significant: $+$0.029 [$-$0.004, 0.063]. Contrast is noisy because most observed shares come from five annotators, and it varies widely between paintings. Figure~\ref{fig:st3} in the appendix shows one success and one weaker case.
+
+In pilot runs I also tied the weights of similar languages through a multi-task prior based on their covariance. This did not improve cross-validated contrast (0.428--0.445, against 0.446 without it), so similarity between languages helps when responses are revealed, as in ST2, but not here.
+
+\section{Conclusion}
+
+One language-aware image model, reused in three ways, beats the official baselines on all three ArtEmotion-28 subtasks. Keeping image and text separate until the end lets the painting help where joint fine-tuning did not, and makes it possible to measure by how much. The measured gain is significant for most of the ensembles but small, and for the best one it is within noise. The clearest result is in ST2: what a culture feels about a painting is predicted best by combining the painting with how other cultures responded.
+
+There are three limitations. All results are on 86 development paintings. The positive/negative split hides differences such as awe against amusement. Finally, a language is not a culture: the estimates here describe the annotators of this dataset and should not be used to make claims about groups of people or to profile individuals. Future work could fit the fusion weights on out-of-fold training predictions instead of the small development set.
+
+\section*{Acknowledgments}
+I thank the teaching assistants for their guidance. This work was done for the course \emph{Advanced Language and Multimodal Models} at AIMS South Africa, taught by Shamsuddeen Hassan Muhammad and Idris Abdulmumin, whose teaching has had a lasting impact on my learning.
+
+\bibliography{references}
+\bibliographystyle{acl_natbib}
+
+\clearpage
+\onecolumn
+\appendix
+
+\noindent{\Large\bfseries Appendix}\par\medskip
+\noindent The appendix is organised as follows: implementation details (\ref{app:hyper}), training data (\ref{app:data}), earlier ST1 experiments (\ref{app:earlier}), ST1 results per language and emotion (\ref{app:st1}), ST3 examples (\ref{app:st3}) and further ST2 analysis (\ref{app:st2}).
+
+\section{Implementation Details}
+\label{app:hyper}
+
+Table~\ref{tab:hyper} lists the settings of every component. The software was Transformers 4.57.6, scikit-learn and PyTorch.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{0.72\textwidth}@{}}
+\toprule
+Used in & Component & Setting \\
+\midrule
+ST1 & XLM-R & \texttt{xlm-roberta-base}, official code: learning rate 2e-5, batch 32, 96 tokens, early stopping; best epoch 6 \\
+ & AfroXLMR & \texttt{Davlan/afro-xlmr-base}: learning rate 2e-5, batch 32, 96 tokens, 3 epochs (14,292 steps), AdamW, weight decay 0.01, linear schedule with warm-up, loss weights $\propto 1/\sqrt{\text{class frequency}}$ \\
+ & TF-IDF & character 2--4-grams within words, 100,000 features, balanced linear SVMs, margins scaled by 2.5 \\
+ & Fusion grids & $a \in \{0, 0.5, 1, 1.5, 2\}$; $b \in \{0, 0.5, 1, 1.5\}$; $\tau \in \{0, 0.15, 0.3, 0.45\}$; $\alpha \in \{0, 0.25, \ldots, 1.5, 2, 2.5, 3\}$ \\
+ & Chosen $(a, b, \tau, \alpha)$ & (1.5, 0.5, 0.45, 2) and (1.5, 0.5, 0.15, 1.5) on the two halves; (1.5, 0.5, 0.15, 2) on all development data \\
+\midrule
+ST2 & Kriging & shrinkage weight 30 paintings; share variance floor 0.05; predictions clipped to $[0.02, 0.98]$ \\
+\midrule
+All & Vision encoders & \texttt{clip-vit-base-patch32}, \texttt{clip-vit-large-patch14}, \texttt{siglip2-base-patch16-224} \\
+ & Image model & L-BFGS, 80 iterations; L2 penalties on $(w, u)$: (1, 5) for ST1, (3.3, 3.3) for ST2 and ST3 \\
+\bottomrule
+\end{tabular}
+\caption{Settings needed to reproduce the system.}
+\label{tab:hyper}
+\end{table}
+
+\section{Training Data}
+\label{app:data}
+
+\begin{figure}[H]
+\begin{minipage}[c]{0.52\textwidth}
+\includegraphics[width=\textwidth]{figures/fig_data_emotions.pdf}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\textwidth}
+Figure~\ref{fig:data} shows how differently the 28 languages use the eight emotions. Contentment is the most common label in most languages, but amusement leads in Urdu and Tamil, and disgust in Kyrgyz. Anger is rare everywhere. These differences are why the ST1 system models the language prior $\pi_l$ explicitly.
+\caption{Emotion distribution per language in the training data, in percent of captions. Languages are sorted by their share of positive emotions, which are left of the line.}
+\label{fig:data}
+\end{minipage}
+\end{figure}
+
+\clearpage
+\section{Earlier ST1 Experiments}
+\label{app:earlier}
+
+Before building the system in this paper, I tried to make a jointly trained model affordable. I adapted the top four layers of XLM-R with LoRA \citep{hu-etal-2021-lora} (rank 8) and trained small fusion heads on frozen ViT features \citep{dosovitskiy-etal-2021-vit}. Table~\ref{tab:earlier} shows that the painting gave much larger gains there, up to $+$0.062, but on top of a much weaker text model. The choice between gated fusion and concatenation made no difference, and adapting ViT with LoRA for two epochs did not help. All of these systems stay below the official baseline, which led me to strengthen the text side and add the image late.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Training data & System & Text & MM & Gain \\
+\midrule
+20\% & Frozen XLM-R + ViT, MLP & 0.272 & 0.239 & $-$0.033 \\
+ & XLM-R LoRA, gated fusion & 0.306 & 0.368 & $+$0.062 \\
+\midrule
+100\% & XLM-R LoRA (4 epochs), gated fusion & 0.416 & 0.468 & $+$0.051 \\
+ & XLM-R LoRA (8 epochs), gated fusion & 0.447 & \textbf{0.490} & $+$0.044 \\
+ & \quad without auxiliary image loss & 0.447 & 0.488 & $+$0.041 \\
+ & \quad without class weights & 0.447 & 0.478 & $+$0.032 \\
+ & \quad concatenation instead of gate & 0.447 & \textbf{0.490} & $+$0.044 \\
+ & \quad ViT also adapted with LoRA & 0.447 & 0.475 & $+$0.028 \\
+\bottomrule
+\end{tabular}
+\caption{Earlier ST1 systems, development macro-F1. Indented rows change one part of the 8-epoch system. Epochs were selected on the development set. Gains are computed before rounding.}
+\label{tab:earlier}
+\end{table}
+
+\section{ST1 Results per Language and Emotion}
+\label{app:st1}
+
+Figure~\ref{fig:langs} breaks the ST1 scores down by language. The final multimodal run is below the official one only for Tamil and Arabic. The image gain varies widely in size and sign; the large value for Igbo is discussed in Section~\ref{sec:st1results}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/st1_languages.pdf}
+\caption{ST1 macro-F1 per language. (a) Official multimodal baseline against the final multimodal run of this paper. (b) Difference between its multimodal and text-only runs.}
+\label{fig:langs}
+\end{figure}
+
+Figure~\ref{fig:emotions} gives the confusion matrix and the F1 score of each emotion, discussed under \emph{Errors} in Section~\ref{sec:st1results}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_st1_emotions.pdf}
+\caption{ST1 by emotion for the final system. (a) Confusion matrix in percent of gold labels. (b) F1 per emotion, pooled over languages.}
+\label{fig:emotions}
+\end{figure}
+
+\section{ST3 Examples}
+\label{app:st3}
+
+Figure~\ref{fig:st3} compares predicted and observed shares for a painting where the system does well and one where it does less well.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/st3_examples.pdf}
+\caption{ST3 predictions for two development paintings on which languages disagree strongly. (a) Kuniyoshi, \emph{Uesugi Kenshin} (1844): the model ranks the languages well. (b) Corot, \emph{Saint-Andr\'e-en-Morvan} (1842): it predicts similar shares for all. Predictions are mostly less extreme than the observed shares.}
+\label{fig:st3}
+\end{figure}
+
+\clearpage
+\section{Further ST2 Analysis}
+\label{app:st2}
+
+\paragraph{Calibration.} Figure~\ref{fig:calibration} compares predicted with observed shares. Copying the source is overconfident at the extremes, where log loss punishes errors most. The final system's predictions stay close to the diagonal.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_st2_systems_calibration.pdf}
+\caption{ST2. (a) Log loss of the systems in Table~\ref{tab:st2}. (b) Observed against predicted positive share.}
+\label{fig:calibration}
+\end{figure}
+
+\paragraph{Languages.} Figure~\ref{fig:st2langs} shows that the improvement over the official blend holds for every scored target language. Figure~\ref{fig:corr} shows the correlations that kriging relies on, estimated after removing what the image model already explains.
+
+\begin{figure}[H]
+\begin{minipage}[t]{0.44\textwidth}
+\centering
+\includegraphics[height=7.4cm]{figures/fig_st2_languages.pdf}
+\caption{ST2 log loss per target language.}
+\label{fig:st2langs}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.53\textwidth}
+\centering
+\includegraphics[height=7.4cm]{figures/fig_st2_language_correlation.pdf}
+\caption{Estimated correlation between languages' deviations from the image model, for languages with at least 100 training paintings.}
+\label{fig:corr}
+\end{minipage}
+\end{figure}
+
+\end{document}

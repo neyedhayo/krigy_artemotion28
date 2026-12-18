@@ -1,0 +1,19 @@
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# Model files and caches stay on Google Drive
+*.pt
+*.safetensors
+*.npy
+*.npz
+.DS_Store
